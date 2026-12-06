@@ -10,7 +10,7 @@ bakerloo,Bakerloo,9,9.57,6,14,11,78.6
 bakerloo,Bakerloo,10,8.71,3,14,11,78.6
 bakerloo,Bakerloo,11,7.5,3,6,3,50.0
 bakerloo,Bakerloo,12,9.0,6,8,6,75.0
-bakerloo,Bakerloo,13,8.5,6,6,3,50.0
+bakerloo,Bakerloo,13,8.0,5,7,3,42.9
 bakerloo,Bakerloo,14,8.75,6,8,4,50.0
 bakerloo,Bakerloo,15,9.0,5,12,8,66.7
 bakerloo,Bakerloo,16,8.0,3,8,4,50.0
@@ -33,7 +33,7 @@ central,Central,9,9.31,6,13,7,53.8
 central,Central,10,8.86,6,14,4,28.6
 central,Central,11,8.0,3,6,3,50.0
 central,Central,12,9.5,9,8,4,50.0
-central,Central,13,8.67,6,6,1,16.7
+central,Central,13,8.71,6,7,1,14.3
 central,Central,14,9.0,6,8,3,37.5
 central,Central,15,9.33,6,12,7,58.3
 central,Central,16,8.44,6,9,1,11.1
@@ -55,7 +55,7 @@ circle,Circle,9,9.54,5,13,11,84.6
 circle,Circle,10,8.38,2,13,9,69.2
 circle,Circle,11,7.33,3,6,3,50.0
 circle,Circle,12,10.0,10,8,8,100.0
-circle,Circle,13,7.5,5,6,3,50.0
+circle,Circle,13,7.86,5,7,4,57.1
 circle,Circle,14,8.22,3,9,6,66.7
 circle,Circle,15,9.58,5,12,11,91.7
 circle,Circle,16,9.25,5,8,6,75.0
@@ -77,7 +77,7 @@ district,District,9,8.0,3,13,3,23.1
 district,District,10,8.85,5,13,8,61.5
 district,District,11,8.0,5,5,2,40.0
 district,District,12,8.1,5,10,5,50.0
-district,District,13,6.83,5,6,2,33.3
+district,District,13,6.57,5,7,2,28.6
 district,District,14,6.91,3,11,2,18.2
 district,District,15,7.67,3,15,4,26.7
 district,District,16,7.44,3,9,3,33.3
@@ -99,7 +99,7 @@ elizabeth,Elizabeth line,9,8.62,5,13,7,53.8
 elizabeth,Elizabeth line,10,9.23,5,13,10,76.9
 elizabeth,Elizabeth line,11,9.2,7,5,3,60.0
 elizabeth,Elizabeth line,12,9.62,7,8,7,87.5
-elizabeth,Elizabeth line,13,8.5,5,6,4,66.7
+elizabeth,Elizabeth line,13,8.71,5,7,5,71.4
 elizabeth,Elizabeth line,14,10.0,10,8,8,100.0
 elizabeth,Elizabeth line,15,8.93,6,15,9,60.0
 elizabeth,Elizabeth line,16,8.4,6,10,5,50.0
@@ -120,7 +120,7 @@ hammersmith-city,Hammersmith & City,9,10.0,10,7,7,100.0
 hammersmith-city,Hammersmith & City,10,10.0,10,3,3,100.0
 hammersmith-city,Hammersmith & City,11,6.0,6,1,0,0.0
 hammersmith-city,Hammersmith & City,12,10.0,10,2,2,100.0
-hammersmith-city,Hammersmith & City,13,10.0,10,1,1,100.0
+hammersmith-city,Hammersmith & City,13,10.0,10,2,2,100.0
 hammersmith-city,Hammersmith & City,14,9.0,9,1,0,0.0
 hammersmith-city,Hammersmith & City,15,10.0,10,4,4,100.0
 hammersmith-city,Hammersmith & City,16,7.5,5,2,1,50.0
@@ -143,7 +143,7 @@ jubilee,Jubilee,9,9.0,3,14,9,64.3
 jubilee,Jubilee,10,10.0,10,13,13,100.0
 jubilee,Jubilee,11,9.8,9,5,4,80.0
 jubilee,Jubilee,12,10.0,10,8,8,100.0
-jubilee,Jubilee,13,9.67,9,6,4,66.7
+jubilee,Jubilee,13,9.71,9,7,5,71.4
 jubilee,Jubilee,14,9.38,6,8,6,75.0
 jubilee,Jubilee,15,9.15,3,13,11,84.6
 jubilee,Jubilee,16,10.0,10,8,8,100.0
@@ -166,7 +166,7 @@ metropolitan,Metropolitan,9,9.08,6,13,7,53.8
 metropolitan,Metropolitan,10,8.43,3,14,8,57.1
 metropolitan,Metropolitan,11,7.83,3,6,2,33.3
 metropolitan,Metropolitan,12,9.88,9,8,7,87.5
-metropolitan,Metropolitan,13,8.83,5,6,3,50.0
+metropolitan,Metropolitan,13,9.0,5,7,4,57.1
 metropolitan,Metropolitan,14,9.33,6,9,6,66.7
 metropolitan,Metropolitan,15,9.83,9,12,10,83.3
 metropolitan,Metropolitan,16,8.5,3,10,4,40.0
@@ -189,7 +189,7 @@ northern,Northern,9,8.85,5,13,5,38.5
 northern,Northern,10,9.21,6,14,9,64.3
 northern,Northern,11,9.2,6,5,4,80.0
 northern,Northern,12,8.56,3,9,5,55.6
-northern,Northern,13,9.83,9,6,5,83.3
+northern,Northern,13,9.86,9,7,6,85.7
 northern,Northern,14,8.11,3,9,5,55.6
 northern,Northern,15,9.21,6,14,9,64.3
 northern,Northern,16,9.25,5,8,6,75.0
@@ -212,7 +212,7 @@ piccadilly,Piccadilly,9,9.42,3,12,11,91.7
 piccadilly,Piccadilly,10,9.08,3,13,10,76.9
 piccadilly,Piccadilly,11,7.0,3,6,1,16.7
 piccadilly,Piccadilly,12,7.12,3,8,2,25.0
-piccadilly,Piccadilly,13,9.0,5,6,4,66.7
+piccadilly,Piccadilly,13,9.14,5,7,5,71.4
 piccadilly,Piccadilly,14,9.88,9,8,7,87.5
 piccadilly,Piccadilly,15,7.64,3,11,5,45.5
 piccadilly,Piccadilly,16,9.0,5,7,4,57.1
@@ -235,7 +235,7 @@ victoria,Victoria,9,9.38,6,13,8,61.5
 victoria,Victoria,10,9.77,9,13,10,76.9
 victoria,Victoria,11,9.2,6,5,4,80.0
 victoria,Victoria,12,9.5,6,8,7,87.5
-victoria,Victoria,13,9.67,9,6,4,66.7
+victoria,Victoria,13,9.71,9,7,5,71.4
 victoria,Victoria,14,9.12,6,8,4,50.0
 victoria,Victoria,15,8.83,2,12,8,66.7
 victoria,Victoria,16,10.0,10,8,8,100.0
