@@ -23,7 +23,7 @@ bakerloo,Bakerloo,22,8.12,3,34,15,44.1
 bakerloo,Bakerloo,23,8.11,3,19,10,52.6
 central,Central,0,9.55,6,11,9,81.8
 central,Central,1,10.0,10,6,6,100.0
-central,Central,2,10.0,10,4,4,100.0
+central,Central,2,9.0,5,5,4,80.0
 central,Central,4,10.0,10,8,8,100.0
 central,Central,5,9.12,3,8,7,87.5
 central,Central,6,9.88,9,8,7,87.5
@@ -133,7 +133,7 @@ hammersmith-city,Hammersmith & City,22,7.33,6,3,1,33.3
 hammersmith-city,Hammersmith & City,23,8.29,3,7,4,57.1
 jubilee,Jubilee,0,9.91,9,11,10,90.9
 jubilee,Jubilee,1,9.86,9,7,6,85.7
-jubilee,Jubilee,2,10.0,10,4,4,100.0
+jubilee,Jubilee,2,9.8,9,5,4,80.0
 jubilee,Jubilee,4,10.0,10,8,8,100.0
 jubilee,Jubilee,5,10.0,10,8,8,100.0
 jubilee,Jubilee,6,10.0,10,8,8,100.0
@@ -179,7 +179,7 @@ metropolitan,Metropolitan,22,9.0,6,34,12,35.3
 metropolitan,Metropolitan,23,8.37,3,19,10,52.6
 northern,Northern,0,9.18,3,11,8,72.7
 northern,Northern,1,7.67,3,9,5,55.6
-northern,Northern,2,6.4,3,5,1,20.0
+northern,Northern,2,7.0,3,6,2,33.3
 northern,Northern,4,8.25,3,8,6,75.0
 northern,Northern,5,9.0,3,8,6,75.0
 northern,Northern,6,8.0,3,10,5,50.0
@@ -202,7 +202,7 @@ northern,Northern,22,9.76,9,33,25,75.8
 northern,Northern,23,9.5,5,18,13,72.2
 piccadilly,Piccadilly,0,6.73,3,11,3,27.3
 piccadilly,Piccadilly,1,10.0,10,7,7,100.0
-piccadilly,Piccadilly,2,8.75,5,4,3,75.0
+piccadilly,Piccadilly,2,9.0,5,5,4,80.0
 piccadilly,Piccadilly,4,8.25,5,8,5,62.5
 piccadilly,Piccadilly,5,8.56,3,9,6,66.7
 piccadilly,Piccadilly,6,10.0,10,7,7,100.0
@@ -225,7 +225,7 @@ piccadilly,Piccadilly,22,8.2,3,35,22,62.9
 piccadilly,Piccadilly,23,8.29,3,17,11,64.7
 victoria,Victoria,0,9.82,9,11,9,81.8
 victoria,Victoria,1,10.0,10,7,7,100.0
-victoria,Victoria,2,10.0,10,4,4,100.0
+victoria,Victoria,2,10.0,10,5,5,100.0
 victoria,Victoria,4,9.88,9,8,7,87.5
 victoria,Victoria,5,9.88,9,8,7,87.5
 victoria,Victoria,6,9.75,9,8,6,75.0
@@ -247,6 +247,7 @@ victoria,Victoria,21,9.21,3,24,17,70.8
 victoria,Victoria,22,9.39,6,33,22,66.7
 victoria,Victoria,23,9.17,6,18,12,66.7
 waterloo-city,Waterloo & City,0,10.0,10,1,1,100.0
+waterloo-city,Waterloo & City,2,10.0,10,1,1,100.0
 waterloo-city,Waterloo & City,7,10.0,10,3,3,100.0
 waterloo-city,Waterloo & City,8,10.0,10,1,1,100.0
 waterloo-city,Waterloo & City,9,9.33,6,6,5,83.3
