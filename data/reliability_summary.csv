@@ -1,6 +1,7 @@
 line_id,line_name,hour,avg_severity,min_severity,snapshot_count,good_service_count,pct_good_service
 bakerloo,Bakerloo,0,9.36,5,11,8,72.7
 bakerloo,Bakerloo,1,10.0,10,4,4,100.0
+bakerloo,Bakerloo,3,10.0,10,1,1,100.0
 bakerloo,Bakerloo,4,10.0,10,7,7,100.0
 bakerloo,Bakerloo,5,10.0,10,8,8,100.0
 bakerloo,Bakerloo,6,9.83,9,12,10,83.3
@@ -24,6 +25,7 @@ bakerloo,Bakerloo,23,8.29,3,24,13,54.2
 central,Central,0,9.54,6,13,10,76.9
 central,Central,1,9.8,9,10,8,80.0
 central,Central,2,9.0,5,5,4,80.0
+central,Central,3,4.5,3,2,0,0.0
 central,Central,4,10.0,10,8,8,100.0
 central,Central,5,9.12,3,8,7,87.5
 central,Central,6,9.75,9,12,9,75.0
@@ -46,6 +48,7 @@ central,Central,22,9.27,6,41,20,48.8
 central,Central,23,9.04,5,23,11,47.8
 circle,Circle,0,9.0,5,11,7,63.6
 circle,Circle,1,8.33,5,6,4,66.7
+circle,Circle,3,10.0,10,1,1,100.0
 circle,Circle,4,8.57,5,7,5,71.4
 circle,Circle,5,10.0,10,8,8,100.0
 circle,Circle,6,8.38,3,13,9,69.2
@@ -69,6 +72,7 @@ circle,Circle,23,8.68,2,22,15,68.2
 district,District,0,6.69,3,16,5,31.2
 district,District,1,7.38,5,8,3,37.5
 district,District,2,5.0,5,3,0,0.0
+district,District,3,10.0,10,1,1,100.0
 district,District,4,7.0,5,7,2,28.6
 district,District,5,8.11,6,9,4,44.4
 district,District,6,7.29,3,14,5,35.7
@@ -92,7 +96,7 @@ district,District,23,7.56,3,25,6,24.0
 elizabeth,Elizabeth line,0,9.0,5,11,8,72.7
 elizabeth,Elizabeth line,1,8.14,5,7,4,57.1
 elizabeth,Elizabeth line,2,5.0,5,2,0,0.0
-elizabeth,Elizabeth line,3,5.0,5,1,0,0.0
+elizabeth,Elizabeth line,3,5.0,5,3,0,0.0
 elizabeth,Elizabeth line,4,8.86,5,7,5,71.4
 elizabeth,Elizabeth line,5,9.5,6,8,7,87.5
 elizabeth,Elizabeth line,6,7.93,3,14,8,57.1
@@ -116,6 +120,7 @@ elizabeth,Elizabeth line,23,8.45,5,22,12,54.5
 hammersmith-city,Hammersmith & City,0,8.5,5,6,4,66.7
 hammersmith-city,Hammersmith & City,1,9.0,5,5,4,80.0
 hammersmith-city,Hammersmith & City,2,5.0,5,1,0,0.0
+hammersmith-city,Hammersmith & City,3,10.0,10,1,1,100.0
 hammersmith-city,Hammersmith & City,4,10.0,10,2,2,100.0
 hammersmith-city,Hammersmith & City,5,10.0,10,1,1,100.0
 hammersmith-city,Hammersmith & City,6,8.75,5,4,3,75.0
@@ -139,6 +144,7 @@ hammersmith-city,Hammersmith & City,23,8.36,3,11,6,54.5
 jubilee,Jubilee,0,9.92,9,13,12,92.3
 jubilee,Jubilee,1,9.91,9,11,10,90.9
 jubilee,Jubilee,2,9.8,9,5,4,80.0
+jubilee,Jubilee,3,10.0,10,1,1,100.0
 jubilee,Jubilee,4,10.0,10,8,8,100.0
 jubilee,Jubilee,5,10.0,10,8,8,100.0
 jubilee,Jubilee,6,10.0,10,12,12,100.0
@@ -162,6 +168,7 @@ jubilee,Jubilee,23,9.64,6,22,17,77.3
 metropolitan,Metropolitan,0,8.55,6,11,4,36.4
 metropolitan,Metropolitan,1,10.0,10,5,5,100.0
 metropolitan,Metropolitan,2,10.0,10,1,1,100.0
+metropolitan,Metropolitan,3,5.0,5,1,0,0.0
 metropolitan,Metropolitan,4,9.14,5,7,5,71.4
 metropolitan,Metropolitan,5,9.22,6,9,5,55.6
 metropolitan,Metropolitan,6,9.92,9,12,11,91.7
@@ -185,6 +192,7 @@ metropolitan,Metropolitan,23,8.46,3,24,12,50.0
 northern,Northern,0,9.31,3,13,10,76.9
 northern,Northern,1,8.38,3,13,9,69.2
 northern,Northern,2,7.0,3,6,2,33.3
+northern,Northern,3,10.0,10,1,1,100.0
 northern,Northern,4,8.25,3,8,6,75.0
 northern,Northern,5,9.0,3,8,6,75.0
 northern,Northern,6,8.07,3,14,8,57.1
@@ -208,7 +216,7 @@ northern,Northern,23,9.59,5,22,17,77.3
 piccadilly,Piccadilly,0,6.71,3,14,4,28.6
 piccadilly,Piccadilly,1,9.45,5,11,9,81.8
 piccadilly,Piccadilly,2,7.86,5,7,4,57.1
-piccadilly,Piccadilly,3,5.0,5,1,0,0.0
+piccadilly,Piccadilly,3,5.33,5,3,0,0.0
 piccadilly,Piccadilly,4,8.25,5,8,5,62.5
 piccadilly,Piccadilly,5,8.56,3,9,6,66.7
 piccadilly,Piccadilly,6,9.09,5,11,9,81.8
@@ -232,6 +240,7 @@ piccadilly,Piccadilly,23,8.0,3,22,12,54.5
 victoria,Victoria,0,9.85,9,13,11,84.6
 victoria,Victoria,1,10.0,10,11,11,100.0
 victoria,Victoria,2,10.0,10,5,5,100.0
+victoria,Victoria,3,10.0,10,1,1,100.0
 victoria,Victoria,4,9.88,9,8,7,87.5
 victoria,Victoria,5,9.88,9,8,7,87.5
 victoria,Victoria,6,9.83,9,12,10,83.3
