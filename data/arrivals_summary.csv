@@ -1,452 +1,452 @@
 line_id,line_name,station_name,naptan_id,avg_wait_seconds,min_wait_seconds,max_wait_seconds,total_arrivals,avg_wait_minutes,snapshot_time,snapshot_count,sum_wait_seconds
-bakerloo,Bakerloo,Baker Street Underground Station,940GZZLUBST,244.4,1,1104,2593,4.07,2027-01-01 19:33:33,351,85771.0
-bakerloo,Bakerloo,Charing Cross Underground Station,940GZZLUCHX,351.8,1,1584,2440,5.86,2027-01-01 19:33:33,353,124182.0
-bakerloo,Bakerloo,Elephant & Castle Underground Station,940GZZLUEAC,249.6,1,1727,4105,4.16,2027-01-01 19:33:33,351,87611.0
-bakerloo,Bakerloo,Embankment Underground Station,940GZZLUEMB,388.8,1,1644,2348,6.48,2027-01-01 19:33:33,353,137231.0
-bakerloo,Bakerloo,Edgware Road (Bakerloo) Underground Station,940GZZLUERB,211.9,1,956,2628,3.53,2027-01-01 19:33:33,353,74807.0
-bakerloo,Bakerloo,Harrow & Wealdstone Underground Station,940GZZLUHAW,282.1,2,1795,698,4.7,2027-01-01 19:33:33,273,77024.0
-bakerloo,Bakerloo,Harlesden Underground Station,940GZZLUHSN,221.6,1,860,1493,3.69,2027-01-01 19:33:33,351,77765.0
-bakerloo,Bakerloo,Kenton Underground Station,940GZZLUKEN,269.1,1,1784,757,4.49,2027-01-01 19:33:33,278,74811.0
-bakerloo,Bakerloo,Kilburn Park Underground Station,940GZZLUKPK,111.6,1,1505,2900,1.86,2027-01-01 19:33:33,354,39501.0
-bakerloo,Bakerloo,Kensal Green Underground Station,940GZZLUKSL,188.0,3,1670,1687,3.13,2027-01-01 19:33:33,354,66561.0
-bakerloo,Bakerloo,Lambeth North Underground Station,940GZZLULBN,431.6,1,1658,2207,7.19,2027-01-01 19:33:33,349,150616.0
-bakerloo,Bakerloo,Maida Vale Underground Station,940GZZLUMVL,142.7,1,1625,2872,2.38,2027-01-01 19:33:33,354,50518.0
-bakerloo,Bakerloo,Marylebone Underground Station,940GZZLUMYB,220.2,1,983,2634,3.67,2027-01-01 19:33:33,353,77720.0
-bakerloo,Bakerloo,North Wembley Underground Station,940GZZLUNWY,298.2,1,1818,828,4.97,2027-01-01 19:33:33,280,83487.0
-bakerloo,Bakerloo,Oxford Circus Underground Station,940GZZLUOXC,285.6,1,1343,2519,4.76,2027-01-01 19:33:33,351,100253.0
-bakerloo,Bakerloo,Paddington Underground Station,940GZZLUPAC,173.0,1,1016,2675,2.88,2027-01-01 19:33:33,348,60201.0
-bakerloo,Bakerloo,Paddington (H&C Line)-Underground,940GZZLUPAH,141.2,12,373,39,2.35,2027-01-01 19:33:33,5,706.0
-bakerloo,Bakerloo,Piccadilly Circus Underground Station,940GZZLUPCC,315.3,1,1463,2493,5.26,2027-01-01 19:33:33,351,110680.0
-bakerloo,Bakerloo,Queen's Park Underground Station,940GZZLUQPS,74.8,1,1386,2982,1.25,2027-01-01 19:33:33,354,26495.0
-bakerloo,Bakerloo,Regent's Park Underground Station,940GZZLURGP,264.1,1,1223,2552,4.4,2027-01-01 19:33:33,351,92712.0
-bakerloo,Bakerloo,Stonebridge Park Underground Station,940GZZLUSGP,240.0,1,1271,1450,4.0,2027-01-01 19:33:33,351,84224.0
-bakerloo,Bakerloo,South Kenton Underground Station,940GZZLUSKT,298.6,1,1554,791,4.98,2027-01-01 19:33:33,279,83302.0
-bakerloo,Bakerloo,Willesden Junction Underground Station,940GZZLUWJN,162.6,1,980,1582,2.71,2027-01-01 19:33:33,352,57228.0
-bakerloo,Bakerloo,Warwick Avenue Underground Station,940GZZLUWKA,159.9,1,1686,2852,2.66,2027-01-01 19:33:33,354,56617.0
-bakerloo,Bakerloo,Waterloo Underground Station,940GZZLUWLO,401.2,1,1703,2323,6.69,2027-01-01 19:33:33,353,141619.0
-bakerloo,Bakerloo,Wembley Central Underground Station,940GZZLUWYC,297.3,1,1644,852,4.96,2027-01-01 19:33:33,283,84138.0
-central,Central,Barkingside Underground Station,940GZZLUBKE,209.8,1,1504,1323,3.5,2027-01-01 19:33:33,301,63153.0
-central,Central,Buckhurst Hill Underground Station,940GZZLUBKH,147.5,1,1029,1777,2.46,2027-01-01 19:33:33,304,44841.0
-central,Central,Bethnal Green Underground Station,940GZZLUBLG,116.7,1,1111,4731,1.94,2027-01-01 19:33:33,298,34789.0
-central,Central,Bond Street Underground Station,940GZZLUBND,101.2,1,1394,4322,1.69,2027-01-01 19:33:33,292,29546.0
-central,Central,Bank Underground Station,940GZZLUBNK,92.8,1,1471,4766,1.55,2027-01-01 19:33:33,294,27277.0
-central,Central,Chancery Lane Underground Station,940GZZLUCHL,109.1,1,1754,4586,1.82,2027-01-01 19:33:33,293,31977.0
-central,Central,Chigwell Underground Station,940GZZLUCWL,557.9,6,1796,213,9.3,2027-01-01 19:33:33,146,81459.0
-central,Central,Debden Underground Station,940GZZLUDBN,190.7,1,1389,1281,3.18,2027-01-01 19:33:33,292,55698.0
-central,Central,East Acton Underground Station,940GZZLUEAN,129.4,1,1685,2938,2.16,2027-01-01 19:33:33,298,38555.0
-central,Central,Ealing Broadway Underground Station,940GZZLUEBY,268.6,1,1596,1737,4.48,2027-01-01 19:33:33,299,80297.0
-central,Central,Epping Underground Station,940GZZLUEPG,200.6,1,1057,2298,3.34,2027-01-01 19:33:33,293,58762.0
-central,Central,Fairlop Underground Station,940GZZLUFLP,236.9,1,1292,1257,3.95,2027-01-01 19:33:33,301,71317.0
-central,Central,Greenford Underground Station,940GZZLUGFD,238.6,1,1571,1296,3.98,2027-01-01 19:33:33,280,66802.0
-central,Central,Grange Hill Underground Station,940GZZLUGGH,571.2,2,1795,218,9.52,2027-01-01 19:33:33,162,92535.0
-central,Central,Gants Hill Underground Station,940GZZLUGTH,173.3,1,1558,1672,2.89,2027-01-01 19:33:33,302,52347.0
-central,Central,Holborn Underground Station,940GZZLUHBN,101.0,1,1694,4574,1.68,2027-01-01 19:33:33,293,29583.0
-central,Central,Hanger Lane Underground Station,940GZZLUHGR,193.2,1,954,1414,3.22,2027-01-01 19:33:33,278,53713.0
-central,Central,Hainault Underground Station,940GZZLUHLT,204.6,1,1381,3769,3.41,2027-01-01 19:33:33,306,62605.0
-central,Central,Holland Park Underground Station,940GZZLUHPK,93.2,1,914,3896,1.55,2027-01-01 19:33:33,295,27492.0
-central,Central,Loughton Underground Station,940GZZLULGN,146.2,1,804,1795,2.44,2027-01-01 19:33:33,310,45330.0
-central,Central,Lancaster Gate Underground Station,940GZZLULGT,96.0,1,1154,4140,1.6,2027-01-01 19:33:33,293,28120.0
-central,Central,Liverpool Street Underground Station,940GZZLULVT,86.0,1,1290,4765,1.43,2027-01-01 19:33:33,297,25548.0
-central,Central,Leyton Underground Station,940GZZLULYN,90.7,1,1181,4218,1.51,2027-01-01 19:33:33,300,27203.0
-central,Central,Leytonstone Underground Station,940GZZLULYS,84.6,1,1121,4274,1.41,2027-01-01 19:33:33,301,25463.0
-central,Central,Marble Arch Underground Station,940GZZLUMBA,93.6,1,1334,4303,1.56,2027-01-01 19:33:33,294,27513.0
-central,Central,Mile End Underground Station,940GZZLUMED,135.7,1,930,4581,2.26,2027-01-01 19:33:33,299,40574.0
-central,Central,North Acton Underground Station,940GZZLUNAN,135.5,1,1374,3080,2.26,2027-01-01 19:33:33,297,40245.0
-central,Central,Newbury Park Underground Station,940GZZLUNBP,179.9,1,1738,1553,3.0,2027-01-01 19:33:33,302,54323.0
-central,Central,Notting Hill Gate Underground Station,940GZZLUNHG,83.0,1,974,3970,1.38,2027-01-01 19:33:33,294,24405.0
-central,Central,Northolt Underground Station,940GZZLUNHT,213.1,1,1305,1240,3.55,2027-01-01 19:33:33,280,59669.0
-central,Central,Oxford Circus Underground Station,940GZZLUOXC,97.0,1,1454,4363,1.62,2027-01-01 19:33:33,292,28329.0
-central,Central,Perivale Underground Station,940GZZLUPVL,199.9,1,1073,1339,3.33,2027-01-01 19:33:33,278,55575.0
-central,Central,Queensway Underground Station,940GZZLUQWY,92.1,1,1093,4092,1.54,2027-01-01 19:33:33,294,27078.0
-central,Central,Redbridge Underground Station,940GZZLURBG,171.2,1,1097,1714,2.85,2027-01-01 19:33:33,299,51174.0
-central,Central,Ruislip Gardens Underground Station,940GZZLURSG,272.4,1,1481,1057,4.54,2027-01-01 19:33:33,284,77372.0
-central,Central,Roding Valley Underground Station,940GZZLURVY,418.9,1,1813,253,6.98,2027-01-01 19:33:33,157,65774.0
-central,Central,Shepherd's Bush (Central) Underground Station,940GZZLUSBC,92.7,1,793,3753,1.55,2027-01-01 19:33:33,295,27344.0
-central,Central,Snaresbrook Underground Station,940GZZLUSNB,171.2,1,1214,2189,2.85,2027-01-01 19:33:33,303,51883.0
-central,Central,St. Paul's Underground Station,940GZZLUSPU,95.4,1,1350,4624,1.59,2027-01-01 19:33:33,292,27852.0
-central,Central,South Ruislip Underground Station,940GZZLUSRP,244.2,2,1319,1076,4.07,2027-01-01 19:33:33,283,69119.0
-central,Central,Stratford Underground Station,940GZZLUSTD,86.9,1,1001,4386,1.45,2027-01-01 19:33:33,299,25981.0
-central,Central,South Woodford Underground Station,940GZZLUSWF,166.8,1,1267,2122,2.78,2027-01-01 19:33:33,304,50703.0
-central,Central,Tottenham Court Road Underground Station,940GZZLUTCR,103.1,1,1574,4446,1.72,2027-01-01 19:33:33,292,30091.0
-central,Central,Theydon Bois Underground Station,940GZZLUTHB,158.7,1,1077,1195,2.64,2027-01-01 19:33:33,292,46337.0
-central,Central,White City Underground Station,940GZZLUWCY,69.3,1,1075,4420,1.16,2027-01-01 19:33:33,306,21193.0
-central,Central,Woodford Underground Station,940GZZLUWOF,113.8,1,1448,2245,1.9,2027-01-01 19:33:33,323,36747.0
-central,Central,West Ruislip Underground Station,940GZZLUWRP,245.9,1,1661,1987,4.1,2027-01-01 19:33:33,285,70093.0
-central,Central,Wanstead Underground Station,940GZZLUWSD,170.8,1,1329,1814,2.85,2027-01-01 19:33:33,298,50898.0
-central,Central,West Acton Underground Station,940GZZLUWTA,319.4,2,1712,881,5.32,2027-01-01 19:33:33,295,94237.0
-circle,Circle,Aldgate Underground Station,940GZZLUALD,218.0,1,1616,1325,3.63,2027-01-01 19:33:33,259,56466.0
-circle,Circle,Barbican Underground Station,940GZZLUBBN,341.0,2,1755,984,5.68,2027-01-01 19:33:33,257,87635.0
-circle,Circle,Blackfriars Underground Station,940GZZLUBKF,306.5,1,1711,1229,5.11,2027-01-01 19:33:33,259,79379.0
-circle,Circle,Baker Street Underground Station,940GZZLUBST,365.4,1,1452,975,6.09,2027-01-01 19:33:33,251,91726.0
-circle,Circle,Bayswater Underground Station,940GZZLUBWT,705.2,220,1637,511,11.75,2027-01-01 19:33:33,244,172080.0
-circle,Circle,Cannon Street Underground Station,940GZZLUCST,234.3,3,1532,1264,3.9,2027-01-01 19:33:33,258,60449.0
-circle,Circle,Embankment Underground Station,940GZZLUEMB,189.5,1,1504,1157,3.16,2027-01-01 19:33:33,243,46056.0
-circle,Circle,Edgware Road (Circle Line) Underground Station,940GZZLUERC,334.8,2,1331,962,5.58,2027-01-01 19:33:33,250,83691.0
-circle,Circle,Euston Square Underground Station,940GZZLUESQ,347.5,6,1752,953,5.79,2027-01-01 19:33:33,256,88957.0
-circle,Circle,Fulham Broadway Underground Station,940GZZLUFBY,767.0,767,767,1,12.78,2027-01-01 19:33:33,1,767.0
-circle,Circle,Farringdon Underground Station,940GZZLUFCN,352.8,1,1635,950,5.88,2027-01-01 19:33:33,256,90312.0
-circle,Circle,Goldhawk Road Underground Station,940GZZLUGHK,262.6,1,836,261,4.38,2027-01-01 19:33:33,206,54093.0
-circle,Circle,Great Portland Street Underground Station,940GZZLUGPS,350.1,1,1737,953,5.84,2027-01-01 19:33:33,254,88928.0
-circle,Circle,Gloucester Road Underground Station,940GZZLUGTR,194.2,1,649,919,3.24,2027-01-01 19:33:33,245,47588.0
-circle,Circle,High Street Kensington Underground Station,940GZZLUHSK,261.8,1,1764,954,4.36,2027-01-01 19:33:33,258,67554.0
-circle,Circle,King's Cross St. Pancras Underground Station,940GZZLUKSX,344.5,2,1730,953,5.74,2027-01-01 19:33:33,255,87847.0
-circle,Circle,Ladbroke Grove Underground Station,940GZZLULAD,319.3,6,1136,370,5.32,2027-01-01 19:33:33,230,73450.0
-circle,Circle,Latimer Road Underground Station,940GZZLULRD,300.3,2,1076,348,5.0,2027-01-01 19:33:33,228,68475.0
-circle,Circle,Liverpool Street Underground Station,940GZZLULVT,360.0,6,1688,696,6.0,2027-01-01 19:33:33,258,92872.0
-circle,Circle,Moorgate Underground Station,940GZZLUMGT,352.7,2,1628,764,5.88,2027-01-01 19:33:33,258,91001.0
-circle,Circle,Monument Underground Station,940GZZLUMMT,246.3,2,1471,1294,4.11,2027-01-01 19:33:33,258,63545.0
-circle,Circle,Mansion House Underground Station,940GZZLUMSH,237.3,1,1592,1280,3.96,2027-01-01 19:33:33,259,61457.0
-circle,Circle,Notting Hill Gate Underground Station,940GZZLUNHG,620.6,130,1517,566,10.34,2027-01-01 19:33:33,245,152053.0
-circle,Circle,Paddington Underground Station,940GZZLUPAC,208.5,1,549,195,3.48,2027-01-01 19:33:33,177,36906.0
-circle,Circle,Paddington (H&C Line)-Underground,940GZZLUPAH,331.8,1,1369,505,5.53,2027-01-01 19:33:33,237,78648.0
-circle,Circle,Royal Oak Underground Station,940GZZLURYO,1302.0,1302,1302,1,21.7,2027-01-01 19:33:33,1,1302.0
-circle,Circle,Shepherd's Bush Market Underground Station,940GZZLUSBM,268.1,2,901,289,4.47,2027-01-01 19:33:33,215,57651.0
-circle,Circle,St. James's Park Underground Station,940GZZLUSJP,199.4,1,1684,1066,3.32,2027-01-01 19:33:33,244,48647.0
-circle,Circle,South Kensington Underground Station,940GZZLUSKS,187.6,1,762,946,3.13,2027-01-01 19:33:33,245,45961.0
-circle,Circle,Sloane Square Underground Station,940GZZLUSSQ,241.5,1,1140,949,4.03,2027-01-01 19:33:33,245,59162.0
-circle,Circle,Temple Underground Station,940GZZLUTMP,221.5,1,1753,1188,3.69,2027-01-01 19:33:33,251,55598.0
-circle,Circle,Tower Hill Underground Station,940GZZLUTWH,198.8,2,1534,1329,3.31,2027-01-01 19:33:33,260,51694.0
-circle,Circle,Victoria Underground Station,940GZZLUVIC,199.6,1,1029,1026,3.33,2027-01-01 19:33:33,244,48695.0
-circle,Circle,Wood Lane Underground Station,940GZZLUWLA,275.0,1,962,322,4.58,2027-01-01 19:33:33,227,62422.0
-circle,Circle,Westminster Underground Station,940GZZLUWSM,215.0,1,1624,1086,3.58,2027-01-01 19:33:33,243,52245.0
-circle,Circle,Westbourne Park Underground Station,940GZZLUWSP,312.2,2,1257,410,5.2,2027-01-01 19:33:33,235,73362.0
-district,District,Acton Town Underground Station,940GZZLUACT,181.5,1,991,454,3.02,2027-01-01 19:33:33,224,40664.0
-district,District,Aldgate East Underground Station,940GZZLUADE,131.4,1,1402,2554,2.19,2027-01-01 19:33:33,282,37047.0
-district,District,Bromley-by-Bow Underground Station,940GZZLUBBB,133.7,1,908,2588,2.23,2027-01-01 19:33:33,287,38382.0
-district,District,Becontree Underground Station,940GZZLUBEC,168.0,1,1270,1780,2.8,2027-01-01 19:33:33,291,48888.0
-district,District,Blackfriars Underground Station,940GZZLUBKF,114.5,1,1244,2685,1.91,2027-01-01 19:33:33,271,31021.0
-district,District,Barking Underground Station,940GZZLUBKG,102.9,1,866,3408,1.72,2027-01-01 19:33:33,293,30153.0
-district,District,Barons Court Underground Station,940GZZLUBSC,159.9,1,1187,1215,2.66,2027-01-01 19:33:33,276,44127.0
-district,District,Bow Road Underground Station,940GZZLUBWR,135.0,1,789,2560,2.25,2027-01-01 19:33:33,285,38465.0
-district,District,Cannon Street Underground Station,940GZZLUCST,101.6,1,1424,2774,1.69,2027-01-01 19:33:33,272,27637.0
-district,District,Chiswick Park Underground Station,940GZZLUCWP,206.8,2,1032,425,3.45,2027-01-01 19:33:33,226,46740.0
-district,District,Dagenham East Underground Station,940GZZLUDGE,168.2,1,1028,1695,2.8,2027-01-01 19:33:33,293,49288.0
-district,District,Dagenham Heathway Underground Station,940GZZLUDGY,168.4,1,908,1737,2.81,2027-01-01 19:33:33,293,49345.0
-district,District,Ealing Broadway Underground Station,940GZZLUEBY,210.3,1,1412,1539,3.51,2027-01-01 19:33:33,255,53630.0
-district,District,Ealing Common Underground Station,940GZZLUECM,248.6,3,1172,465,4.14,2027-01-01 19:33:33,231,57430.0
-district,District,Earl's Court Underground Station,940GZZLUECT,194.4,1,1488,1181,3.24,2027-01-01 19:33:33,268,52102.0
-district,District,East Ham Underground Station,940GZZLUEHM,141.2,1,1329,2693,2.35,2027-01-01 19:33:33,289,40796.0
-district,District,Embankment Underground Station,940GZZLUEMB,103.1,1,1709,2543,1.72,2027-01-01 19:33:33,271,27944.0
-district,District,Elm Park Underground Station,940GZZLUEPK,186.7,1,1120,1523,3.11,2027-01-01 19:33:33,294,54890.0
-district,District,East Putney Underground Station,940GZZLUEPY,164.3,1,1680,1408,2.74,2027-01-01 19:33:33,290,47639.0
-district,District,Edgware Road (Circle Line) Underground Station,940GZZLUERC,250.1,1,1729,668,4.17,2027-01-01 19:33:33,267,66779.0
-district,District,Fulham Broadway Underground Station,940GZZLUFBY,162.8,1,772,1558,2.71,2027-01-01 19:33:33,288,46885.0
-district,District,Gunnersbury Underground Station,940GZZLUGBY,112.0,1,912,357,1.87,2027-01-01 19:33:33,210,23526.0
-district,District,Gloucester Road Underground Station,940GZZLUGTR,117.3,1,1089,1942,1.95,2027-01-01 19:33:33,258,30272.0
-district,District,Hornchurch Underground Station,940GZZLUHCH,181.3,1,1239,1504,3.02,2027-01-01 19:33:33,294,53298.0
-district,District,Hammersmith (Dist&Picc Line) Underground Station,940GZZLUHSD,142.6,1,1128,1215,2.38,2027-01-01 19:33:33,277,39488.0
-district,District,High Street Kensington Underground Station,940GZZLUHSK,190.2,1,1231,1195,3.17,2027-01-01 19:33:33,274,52120.0
-district,District,Kensington (Olympia) Underground Station,940GZZLUKOY,369.4,1,1772,73,6.16,2027-01-01 19:33:33,57,21058.0
-district,District,Kew Gardens Underground Station,940GZZLUKWG,125.1,1,929,362,2.08,2027-01-01 19:33:33,208,26015.0
-district,District,Mile End Underground Station,940GZZLUMED,131.5,1,729,2549,2.19,2027-01-01 19:33:33,285,37473.0
-district,District,Monument Underground Station,940GZZLUMMT,113.7,1,1484,2881,1.9,2027-01-01 19:33:33,272,30922.0
-district,District,Mansion House Underground Station,940GZZLUMSH,93.6,1,1304,2736,1.56,2027-01-01 19:33:33,272,25463.0
-district,District,Paddington Underground Station,940GZZLUPAC,247.5,1,1740,921,4.12,2027-01-01 19:33:33,258,63863.0
-district,District,Plaistow Underground Station,940GZZLUPLW,133.4,1,1258,2683,2.22,2027-01-01 19:33:33,288,38426.0
-district,District,Parsons Green Underground Station,940GZZLUPSG,152.5,1,1260,1427,2.54,2027-01-01 19:33:33,293,44668.0
-district,District,Putney Bridge Underground Station,940GZZLUPYB,171.1,1,1559,1370,2.85,2027-01-01 19:33:33,292,49962.0
-district,District,Richmond Underground Station,940GZZLURMD,77.6,1,952,1935,1.29,2027-01-01 19:33:33,279,21658.0
-district,District,Ravenscourt Park Underground Station,940GZZLURVP,117.8,1,947,1222,1.96,2027-01-01 19:33:33,277,32624.0
-district,District,Stamford Brook Underground Station,940GZZLUSFB,94.1,1,827,1199,1.57,2027-01-01 19:33:33,278,26164.0
-district,District,Southfields Underground Station,940GZZLUSFS,137.8,1,1342,1545,2.3,2027-01-01 19:33:33,285,39262.0
-district,District,Stepney Green Underground Station,940GZZLUSGN,121.3,1,759,2557,2.02,2027-01-01 19:33:33,284,34436.0
-district,District,St. James's Park Underground Station,940GZZLUSJP,98.1,1,1432,2297,1.64,2027-01-01 19:33:33,257,25208.0
-district,District,South Kensington Underground Station,940GZZLUSKS,102.0,1,1029,1996,1.7,2027-01-01 19:33:33,258,26309.0
-district,District,Sloane Square Underground Station,940GZZLUSSQ,115.1,1,1170,2139,1.92,2027-01-01 19:33:33,260,29920.0
-district,District,Temple Underground Station,940GZZLUTMP,106.7,1,1125,2577,1.78,2027-01-01 19:33:33,271,28925.0
-district,District,Turnham Green Underground Station,940GZZLUTNG,125.5,1,767,785,2.09,2027-01-01 19:33:33,263,32996.0
-district,District,Tower Hill Underground Station,940GZZLUTWH,113.7,1,1605,2930,1.9,2027-01-01 19:33:33,282,32069.0
-district,District,Upminster Bridge Underground Station,940GZZLUUPB,209.6,1,1786,1526,3.49,2027-01-01 19:33:33,297,62264.0
-district,District,Upton Park Underground Station,940GZZLUUPK,144.1,1,1268,2623,2.4,2027-01-01 19:33:33,289,41639.0
-district,District,Upminster Underground Station,940GZZLUUPM,195.8,1,1262,2885,3.26,2027-01-01 19:33:33,296,57956.0
-district,District,Upney Underground Station,940GZZLUUPY,166.2,1,1090,1865,2.77,2027-01-01 19:33:33,290,48212.0
-district,District,Victoria Underground Station,940GZZLUVIC,101.3,1,1311,2254,1.69,2027-01-01 19:33:33,258,26139.0
-district,District,West Brompton Underground Station,940GZZLUWBN,169.6,2,1441,1387,2.83,2027-01-01 19:33:33,286,48494.0
-district,District,West Ham Underground Station,940GZZLUWHM,134.8,1,1318,2588,2.25,2027-01-01 19:33:33,288,38814.0
-district,District,Wimbledon Underground Station,940GZZLUWIM,93.6,1,904,5777,1.56,2027-01-01 19:33:33,307,28734.0
-district,District,Wimbledon Park Underground Station,940GZZLUWIP,138.9,1,1462,1688,2.32,2027-01-01 19:33:33,299,41543.0
-district,District,West Kensington Underground Station,940GZZLUWKN,157.9,1,1307,1216,2.63,2027-01-01 19:33:33,275,43414.0
-district,District,Whitechapel Underground Station,940GZZLUWPL,117.0,1,1582,2645,1.95,2027-01-01 19:33:33,284,33222.0
-district,District,Westminster Underground Station,940GZZLUWSM,102.3,1,1589,2395,1.7,2027-01-01 19:33:33,258,26400.0
-elizabeth,Elizabeth line,Abbey Wood (London) Rail Station,910GABWD,186.8,1,7096,6004,3.11,2027-01-01 19:33:33,259,48390.0
-elizabeth,Elizabeth line,Abbey Wood,910GABWDXR,242.2,1,7096,5921,4.04,2027-01-01 19:33:33,259,62734.0
-elizabeth,Elizabeth line,Acton Main Line Rail Station,910GACTONML,414.9,7,6624,3598,6.92,2027-01-01 19:33:33,242,100399.0
-elizabeth,Elizabeth line,Burnham (Berks) Rail Station,910GBNHAM,522.9,1,5846,3327,8.72,2027-01-01 19:33:33,244,127591.0
-elizabeth,Elizabeth line,Bond Street,910GBONDST,181.0,1,5967,16439,3.02,2027-01-01 19:33:33,264,47776.0
-elizabeth,Elizabeth line,Brentwood Rail Station,910GBRTWOOD,460.3,1,7196,7644,7.67,2027-01-01 19:33:33,308,141784.0
-elizabeth,Elizabeth line,Canary Wharf,910GCANWHRF,283.3,2,6633,8186,4.72,2027-01-01 19:33:33,265,75063.0
-elizabeth,Elizabeth line,Chadwell Heath Rail Station,910GCHDWLHT,342.0,1,7039,8092,5.7,2027-01-01 19:33:33,274,93720.0
-elizabeth,Elizabeth line,Custom House Rail Station,910GCUSTMHS,297.0,1,7046,8192,4.95,2027-01-01 19:33:33,266,78997.0
-elizabeth,Elizabeth line,Ealing Broadway Rail Station,910GEALINGB,465.7,2,7124,8852,7.76,2027-01-01 19:33:33,274,127606.0
-elizabeth,Elizabeth line,Farringdon Rail Station,910GFRNDNLT,187.7,1,5787,16266,3.13,2027-01-01 19:33:33,262,49174.0
-elizabeth,Elizabeth line,Farringdon,910GFRNDXR,187.0,1,5787,16197,3.12,2027-01-01 19:33:33,262,48995.0
-elizabeth,Elizabeth line,Forest Gate Rail Station,910GFRSTGT,283.4,1,6984,8101,4.72,2027-01-01 19:33:33,268,75940.0
-elizabeth,Elizabeth line,Gidea Park Rail Station,910GGIDEAPK,286.5,1,7174,8093,4.78,2027-01-01 19:33:33,299,85651.0
-elizabeth,Elizabeth line,Goodmayes Rail Station,910GGODMAYS,314.2,2,7159,8132,5.24,2027-01-01 19:33:33,274,86080.0
-elizabeth,Elizabeth line,Hanwell Rail Station,910GHANWELL,435.0,3,7104,3521,7.25,2027-01-01 19:33:33,239,103964.0
-elizabeth,Elizabeth line,Hayes & Harlington Rail Station,910GHAYESAH,318.8,1,7054,8590,5.31,2027-01-01 19:33:33,266,84799.0
-elizabeth,Elizabeth line,Harold Wood Rail Station,910GHRLDWOD,394.9,2,7174,7632,6.58,2027-01-01 19:33:33,303,119659.0
-elizabeth,Elizabeth line,Heathrow Terminals 2 & 3 Rail Station,910GHTRWAPT,446.0,2,6979,5204,7.43,2027-01-01 19:33:33,263,117288.0
-elizabeth,Elizabeth line,Heathrow Terminal 4 Rail Station,910GHTRWTM4,400.3,1,6813,2290,6.67,2027-01-01 19:33:33,250,100082.0
-elizabeth,Elizabeth line,Heathrow Terminal 5 Rail Station,910GHTRWTM5,554.8,1,7084,1272,9.25,2027-01-01 19:33:33,250,138710.0
-elizabeth,Elizabeth line,Ilford Rail Station,910GILFORD,290.3,1,6564,8092,4.84,2027-01-01 19:33:33,270,78376.0
-elizabeth,Elizabeth line,Iver Rail Station,910GIVER,590.5,5,6573,2407,9.84,2027-01-01 19:33:33,253,149385.0
-elizabeth,Elizabeth line,Langley (Berks) Rail Station,910GLANGLEY,511.6,2,6753,3256,8.53,2027-01-01 19:33:33,254,129937.0
-elizabeth,Elizabeth line,London Liverpool Street Rail Station,910GLIVST,90.4,1,4402,14160,1.51,2027-01-01 19:33:33,278,25119.0
-elizabeth,Elizabeth line,Liverpool Street,910GLIVSTLL,105.8,1,4402,14092,1.76,2027-01-01 19:33:33,278,29400.0
-elizabeth,Elizabeth line,Manor Park Rail Station,910GMANRPK,260.3,1,6744,8113,4.34,2027-01-01 19:33:33,270,70274.0
-elizabeth,Elizabeth line,Maidenhead Rail Station,910GMDNHEAD,390.6,1,6393,3080,6.51,2027-01-01 19:33:33,260,101568.0
-elizabeth,Elizabeth line,Maryland Rail Station,910GMRYLAND,305.9,1,7104,8092,5.1,2027-01-01 19:33:33,267,81669.0
-elizabeth,Elizabeth line,Paddington,910GPADTLL,121.1,1,5662,14125,2.02,2027-01-01 19:33:33,282,34158.0
-elizabeth,Elizabeth line,London Paddington Rail Station,910GPADTON,120.7,1,5662,14635,2.01,2027-01-01 19:33:33,282,34028.0
-elizabeth,Elizabeth line,Reading Rail Station,910GRDNGSTN,604.7,1,7102,1430,10.08,2027-01-01 19:33:33,237,143315.0
-elizabeth,Elizabeth line,Romford Rail Station,910GROMFORD,344.6,1,7121,8308,5.74,2027-01-01 19:33:33,296,102002.0
-elizabeth,Elizabeth line,Shenfield Rail Station,910GSHENFLD,257.5,1,6802,5224,4.29,2027-01-01 19:33:33,298,76734.0
-elizabeth,Elizabeth line,Slough Rail Station,910GSLOUGH,473.2,4,6813,3420,7.89,2027-01-01 19:33:33,255,120664.0
-elizabeth,Elizabeth line,Stratford (London) Rail Station,910GSTFD,206.1,1,3922,8373,3.44,2027-01-01 19:33:33,281,57919.0
-elizabeth,Elizabeth line,Southall Rail Station,910GSTHALL,395.5,2,7129,7254,6.59,2027-01-01 19:33:33,269,106399.0
-elizabeth,Elizabeth line,Seven Kings Rail Station,910GSVNKNGS,295.6,1,7113,8110,4.93,2027-01-01 19:33:33,272,80404.0
-elizabeth,Elizabeth line,Taplow Rail Station,910GTAPLOW,656.2,6,7164,2212,10.94,2027-01-01 19:33:33,244,160106.0
-elizabeth,Elizabeth line,Tottenham Court Road,910GTOTCTRD,179.1,2,5967,16416,2.98,2027-01-01 19:33:33,262,46927.0
-elizabeth,Elizabeth line,Twyford Rail Station,910GTWYFORD,705.6,3,6147,2198,11.76,2027-01-01 19:33:33,244,172162.0
-elizabeth,Elizabeth line,Whitechapel Rail Station,910GWCHAPEL,225.0,1,6926,16420,3.75,2027-01-01 19:33:33,268,60304.0
-elizabeth,Elizabeth line,Whitechapel,910GWCHAPXR,225.5,1,6926,16217,3.76,2027-01-01 19:33:33,268,60438.0
-elizabeth,Elizabeth line,West Drayton Rail Station,910GWDRYTON,439.4,1,6566,3445,7.32,2027-01-01 19:33:33,254,111599.0
-elizabeth,Elizabeth line,West Ealing Rail Station,910GWEALING,457.1,1,6984,4943,7.62,2027-01-01 19:33:33,240,109703.0
-elizabeth,Elizabeth line,Woolwich,910GWOLWXR,276.3,2,6806,8162,4.61,2027-01-01 19:33:33,267,73772.0
-hammersmith-city,Hammersmith & City,Aldgate East Underground Station,940GZZLUADE,345.1,2,1843,530,5.75,2027-01-01 19:33:33,129,44524.0
-hammersmith-city,Hammersmith & City,Aldgate Underground Station,940GZZLUALD,235.9,4,1547,647,3.93,2027-01-01 19:33:33,122,28781.0
-hammersmith-city,Hammersmith & City,Bromley-by-Bow Underground Station,940GZZLUBBB,354.4,2,1581,637,5.91,2027-01-01 19:33:33,138,48912.0
-hammersmith-city,Hammersmith & City,Barbican Underground Station,940GZZLUBBN,154.6,2,570,1343,2.58,2027-01-01 19:33:33,129,19940.0
-hammersmith-city,Hammersmith & City,Blackfriars Underground Station,940GZZLUBKF,975.2,18,1831,130,16.25,2027-01-01 19:33:33,112,109217.0
-hammersmith-city,Hammersmith & City,Barking Underground Station,940GZZLUBKG,222.7,3,1570,904,3.71,2027-01-01 19:33:33,142,31625.0
-hammersmith-city,Hammersmith & City,Baker Street Underground Station,940GZZLUBST,164.0,1,1384,1162,2.73,2027-01-01 19:33:33,132,21654.0
-hammersmith-city,Hammersmith & City,Bow Road Underground Station,940GZZLUBWR,350.8,3,1750,639,5.85,2027-01-01 19:33:33,138,48415.0
-hammersmith-city,Hammersmith & City,Bayswater Underground Station,940GZZLUBWT,335.8,1,1304,498,5.6,2027-01-01 19:33:33,132,44329.0
-hammersmith-city,Hammersmith & City,Cannon Street Underground Station,940GZZLUCST,903.2,29,1802,147,15.05,2027-01-01 19:33:33,113,102064.0
-hammersmith-city,Hammersmith & City,East Ham Underground Station,940GZZLUEHM,256.1,4,1751,745,4.27,2027-01-01 19:33:33,142,36366.0
-hammersmith-city,Hammersmith & City,Embankment Underground Station,940GZZLUEMB,1048.8,232,1774,101,17.48,2027-01-01 19:33:33,96,100683.0
-hammersmith-city,Hammersmith & City,Edgware Road (Circle Line) Underground Station,940GZZLUERC,61.4,1,1265,1331,1.02,2027-01-01 19:33:33,133,8169.0
-hammersmith-city,Hammersmith & City,Euston Square Underground Station,940GZZLUESQ,160.8,2,689,1162,2.68,2027-01-01 19:33:33,131,21067.0
-hammersmith-city,Hammersmith & City,Farringdon Underground Station,940GZZLUFCN,149.2,3,689,1302,2.49,2027-01-01 19:33:33,128,19104.0
-hammersmith-city,Hammersmith & City,Finchley Road Underground Station,940GZZLUFYR,1100.1,562,1711,259,18.33,2027-01-01 19:33:33,119,130910.0
-hammersmith-city,Hammersmith & City,Goldhawk Road Underground Station,940GZZLUGHK,148.8,2,566,754,2.48,2027-01-01 19:33:33,132,19641.0
-hammersmith-city,Hammersmith & City,Great Portland Street Underground Station,940GZZLUGPS,169.7,1,630,1127,2.83,2027-01-01 19:33:33,131,22235.0
-hammersmith-city,Hammersmith & City,Gloucester Road Underground Station,940GZZLUGTR,702.1,10,1598,16,11.7,2027-01-01 19:33:33,15,10531.0
-hammersmith-city,Hammersmith & City,Hammersmith (H&C Line) Underground Station,940GZZLUHSC,94.6,1,627,2005,1.58,2027-01-01 19:33:33,135,12774.0
-hammersmith-city,Hammersmith & City,High Street Kensington Underground Station,940GZZLUHSK,955.4,17,1700,235,15.92,2027-01-01 19:33:33,134,128028.0
-hammersmith-city,Hammersmith & City,King's Cross St. Pancras Underground Station,940GZZLUKSX,150.2,2,810,1203,2.5,2027-01-01 19:33:33,130,19522.0
-hammersmith-city,Hammersmith & City,Ladbroke Grove Underground Station,940GZZLULAD,149.6,4,587,836,2.49,2027-01-01 19:33:33,131,19599.0
-hammersmith-city,Hammersmith & City,Latimer Road Underground Station,940GZZLULRD,138.3,4,563,826,2.31,2027-01-01 19:33:33,131,18115.0
-hammersmith-city,Hammersmith & City,Liverpool Street Underground Station,940GZZLULVT,147.2,4,483,1272,2.45,2027-01-01 19:33:33,129,18995.0
-hammersmith-city,Hammersmith & City,Mile End Underground Station,940GZZLUMED,403.4,4,1760,635,6.72,2027-01-01 19:33:33,137,55261.0
-hammersmith-city,Hammersmith & City,Moorgate Underground Station,940GZZLUMGT,123.8,2,529,1340,2.06,2027-01-01 19:33:33,128,15846.0
-hammersmith-city,Hammersmith & City,Monument Underground Station,940GZZLUMMT,863.3,28,1810,162,14.39,2027-01-01 19:33:33,117,101009.0
-hammersmith-city,Hammersmith & City,Mansion House Underground Station,940GZZLUMSH,902.3,7,1712,136,15.04,2027-01-01 19:33:33,112,101062.0
-hammersmith-city,Hammersmith & City,Notting Hill Gate Underground Station,940GZZLUNHG,431.8,5,1424,441,7.2,2027-01-01 19:33:33,133,57432.0
-hammersmith-city,Hammersmith & City,Paddington Underground Station,940GZZLUPAC,442.7,1,1011,669,7.38,2027-01-01 19:33:33,132,58442.0
-hammersmith-city,Hammersmith & City,Paddington (H&C Line)-Underground,940GZZLUPAH,176.8,2,911,856,2.95,2027-01-01 19:33:33,130,22985.0
-hammersmith-city,Hammersmith & City,Plaistow Underground Station,940GZZLUPLW,300.3,7,1618,671,5.0,2027-01-01 19:33:33,141,42336.0
-hammersmith-city,Hammersmith & City,Royal Oak Underground Station,940GZZLURYO,126.4,1,971,1088,2.11,2027-01-01 19:33:33,130,16432.0
-hammersmith-city,Hammersmith & City,Shepherd's Bush Market Underground Station,940GZZLUSBM,158.1,1,682,766,2.64,2027-01-01 19:33:33,132,20867.0
-hammersmith-city,Hammersmith & City,Stepney Green Underground Station,940GZZLUSGN,367.0,4,1768,637,6.12,2027-01-01 19:33:33,134,49175.0
-hammersmith-city,Hammersmith & City,St. James's Park Underground Station,940GZZLUSJP,1062.4,99,1738,81,17.71,2027-01-01 19:33:33,79,83930.0
-hammersmith-city,Hammersmith & City,South Kensington Underground Station,940GZZLUSKS,1042.3,92,1751,61,17.37,2027-01-01 19:33:33,60,62536.0
-hammersmith-city,Hammersmith & City,Sloane Square Underground Station,940GZZLUSSQ,1045.6,153,1805,58,17.43,2027-01-01 19:33:33,57,59601.0
-hammersmith-city,Hammersmith & City,Temple Underground Station,940GZZLUTMP,1006.6,112,1713,120,16.78,2027-01-01 19:33:33,109,109721.0
-hammersmith-city,Hammersmith & City,Tower Hill Underground Station,940GZZLUTWH,532.8,6,1768,242,8.88,2027-01-01 19:33:33,121,64469.0
-hammersmith-city,Hammersmith & City,Upton Park Underground Station,940GZZLUUPK,321.5,2,1497,666,5.36,2027-01-01 19:33:33,141,45333.0
-hammersmith-city,Hammersmith & City,Victoria Underground Station,940GZZLUVIC,1028.4,128,1686,70,17.14,2027-01-01 19:33:33,67,68906.0
-hammersmith-city,Hammersmith & City,West Ham Underground Station,940GZZLUWHM,354.9,6,1737,633,5.92,2027-01-01 19:33:33,140,49684.0
-hammersmith-city,Hammersmith & City,Wood Lane Underground Station,940GZZLUWLA,159.5,3,708,793,2.66,2027-01-01 19:33:33,132,21059.0
-hammersmith-city,Hammersmith & City,Whitechapel Underground Station,940GZZLUWPL,382.5,3,1759,525,6.38,2027-01-01 19:33:33,130,49731.0
-hammersmith-city,Hammersmith & City,Westminster Underground Station,940GZZLUWSM,1074.8,11,1816,95,17.91,2027-01-01 19:33:33,91,97803.0
-hammersmith-city,Hammersmith & City,Westbourne Park Underground Station,940GZZLUWSP,169.0,3,1091,846,2.82,2027-01-01 19:33:33,130,21967.0
-hammersmith-city,Hammersmith & City,Wembley Park Underground Station,940GZZLUWYP,1231.0,9,1807,157,20.52,2027-01-01 19:33:33,114,140332.0
-jubilee,Jubilee,Bermondsey Underground Station,940GZZLUBMY,94.9,1,676,3682,1.58,2027-01-01 19:33:33,306,29049.0
-jubilee,Jubilee,Bond Street Underground Station,940GZZLUBND,122.1,1,1609,4407,2.03,2027-01-01 19:33:33,307,37496.0
-jubilee,Jubilee,Baker Street Underground Station,940GZZLUBST,120.7,1,1489,4613,2.01,2027-01-01 19:33:33,307,37058.0
-jubilee,Jubilee,Canning Town Underground Station,940GZZLUCGT,102.2,1,1150,2951,1.7,2027-01-01 19:33:33,310,31680.0
-jubilee,Jubilee,Canons Park Underground Station,940GZZLUCPK,137.9,1,1209,2211,2.3,2027-01-01 19:33:33,304,41935.0
-jubilee,Jubilee,Canada Water Underground Station,940GZZLUCWR,119.0,1,730,3560,1.98,2027-01-01 19:33:33,306,36426.0
-jubilee,Jubilee,Canary Wharf Underground Station,940GZZLUCYF,103.7,1,850,3399,1.73,2027-01-01 19:33:33,306,31732.0
-jubilee,Jubilee,Dollis Hill Underground Station,940GZZLUDOH,97.9,1,779,3450,1.63,2027-01-01 19:33:33,309,30247.0
-jubilee,Jubilee,Finchley Road Underground Station,940GZZLUFYR,99.1,1,1069,4275,1.65,2027-01-01 19:33:33,309,30632.0
-jubilee,Jubilee,Green Park Underground Station,940GZZLUGPK,115.2,1,1789,4256,1.92,2027-01-01 19:33:33,308,35476.0
-jubilee,Jubilee,Kilburn Underground Station,940GZZLUKBN,112.0,1,829,3910,1.87,2027-01-01 19:33:33,309,34617.0
-jubilee,Jubilee,Kingsbury Underground Station,940GZZLUKBY,124.1,2,969,2476,2.07,2027-01-01 19:33:33,303,37594.0
-jubilee,Jubilee,London Bridge Underground Station,940GZZLULNB,80.9,1,478,3869,1.35,2027-01-01 19:33:33,302,24440.0
-jubilee,Jubilee,Neasden Underground Station,940GZZLUNDN,81.3,1,718,3349,1.36,2027-01-01 19:33:33,309,25137.0
-jubilee,Jubilee,North Greenwich Underground Station,940GZZLUNGW,98.1,1,1031,3240,1.64,2027-01-01 19:33:33,306,30008.0
-jubilee,Jubilee,Queensbury Underground Station,940GZZLUQBY,113.3,1,1089,2315,1.89,2027-01-01 19:33:33,303,34329.0
-jubilee,Jubilee,St. John's Wood Underground Station,940GZZLUSJW,115.4,1,1310,4505,1.92,2027-01-01 19:33:33,307,35442.0
-jubilee,Jubilee,Stratford Underground Station,940GZZLUSTD,142.8,1,1571,7461,2.38,2027-01-01 19:33:33,311,44403.0
-jubilee,Jubilee,Stanmore Underground Station,940GZZLUSTM,123.6,1,1329,6215,2.06,2027-01-01 19:33:33,304,37584.0
-jubilee,Jubilee,Swiss Cottage Underground Station,940GZZLUSWC,116.6,1,1190,4317,1.94,2027-01-01 19:33:33,307,35799.0
-jubilee,Jubilee,Southwark Underground Station,940GZZLUSWK,95.8,1,672,3867,1.6,2027-01-01 19:33:33,302,28924.0
-jubilee,Jubilee,West Ham Underground Station,940GZZLUWHM,138.4,1,1391,2702,2.31,2027-01-01 19:33:33,310,42901.0
-jubilee,Jubilee,West Hampstead Underground Station,940GZZLUWHP,97.5,1,950,4084,1.62,2027-01-01 19:33:33,309,30122.0
-jubilee,Jubilee,Willesden Green Underground Station,940GZZLUWIG,109.5,1,682,3807,1.82,2027-01-01 19:33:33,310,33933.0
-jubilee,Jubilee,Waterloo Underground Station,940GZZLUWLO,94.8,1,613,3968,1.58,2027-01-01 19:33:33,302,28633.0
-jubilee,Jubilee,Westminster Underground Station,940GZZLUWSM,102.4,1,911,4099,1.71,2027-01-01 19:33:33,301,30809.0
-jubilee,Jubilee,Wembley Park Underground Station,940GZZLUWYP,85.1,1,1116,3179,1.42,2027-01-01 19:33:33,307,26138.0
-metropolitan,Metropolitan,Aldgate Underground Station,940GZZLUALD,160.7,1,1588,2532,2.68,2027-01-01 19:33:33,269,43234.0
-metropolitan,Metropolitan,Amersham Underground Station,940GZZLUAMS,316.4,1,1746,1241,5.27,2027-01-01 19:33:33,280,88585.0
-metropolitan,Metropolitan,Barbican Underground Station,940GZZLUBBN,183.5,1,1718,2012,3.06,2027-01-01 19:33:33,267,48990.0
-metropolitan,Metropolitan,Baker Street Underground Station,940GZZLUBST,104.1,1,778,2834,1.74,2027-01-01 19:33:33,286,29784.0
-metropolitan,Metropolitan,Chalfont & Latimer Underground Station,940GZZLUCAL,338.9,1,1806,788,5.65,2027-01-01 19:33:33,285,96582.0
-metropolitan,Metropolitan,Chesham Underground Station,940GZZLUCSM,388.8,226,1660,629,6.48,2027-01-01 19:33:33,289,112358.0
-metropolitan,Metropolitan,Croxley Underground Station,940GZZLUCXY,266.9,1,1633,797,4.45,2027-01-01 19:33:33,319,85126.0
-metropolitan,Metropolitan,Chorleywood Underground Station,940GZZLUCYD,245.4,1,1531,755,4.09,2027-01-01 19:33:33,287,70431.0
-metropolitan,Metropolitan,Eastcote Underground Station,940GZZLUEAE,186.5,2,1102,1077,3.11,2027-01-01 19:33:33,300,55942.0
-metropolitan,Metropolitan,Euston Square Underground Station,940GZZLUESQ,180.1,2,1642,1866,3.0,2027-01-01 19:33:33,273,49173.0
-metropolitan,Metropolitan,Farringdon Underground Station,940GZZLUFCN,165.7,1,1838,1996,2.76,2027-01-01 19:33:33,267,44238.0
-metropolitan,Metropolitan,Finchley Road Underground Station,940GZZLUFYR,144.3,1,1748,3045,2.41,2027-01-01 19:33:33,291,42002.0
-metropolitan,Metropolitan,Great Portland Street Underground Station,940GZZLUGPS,174.7,1,1702,1784,2.91,2027-01-01 19:33:33,273,47691.0
-metropolitan,Metropolitan,Hillingdon Underground Station,940GZZLUHGD,239.8,1,1188,1039,4.0,2027-01-01 19:33:33,303,72671.0
-metropolitan,Metropolitan,Harrow-on-the-Hill Underground Station,940GZZLUHOH,186.5,1,1165,5176,3.11,2027-01-01 19:33:33,331,61726.0
-metropolitan,Metropolitan,Ickenham Underground Station,940GZZLUICK,216.5,1,1462,1048,3.61,2027-01-01 19:33:33,304,65803.0
-metropolitan,Metropolitan,King's Cross St. Pancras Underground Station,940GZZLUKSX,149.6,1,1342,1924,2.49,2027-01-01 19:33:33,272,40684.0
-metropolitan,Metropolitan,Liverpool Street Underground Station,940GZZLULVT,171.3,2,1687,2120,2.86,2027-01-01 19:33:33,266,45561.0
-metropolitan,Metropolitan,Moorgate Underground Station,940GZZLUMGT,153.4,1,1808,2158,2.56,2027-01-01 19:33:33,267,40970.0
-metropolitan,Metropolitan,Moor Park Underground Station,940GZZLUMPK,189.9,1,1028,1462,3.16,2027-01-01 19:33:33,325,61708.0
-metropolitan,Metropolitan,Neasden Underground Station,940GZZLUNDN,389.1,2,1739,1778,6.48,2027-01-01 19:33:33,296,115163.0
-metropolitan,Metropolitan,North Harrow Underground Station,940GZZLUNHA,273.8,1,1688,1403,4.56,2027-01-01 19:33:33,326,89274.0
-metropolitan,Metropolitan,Northwick Park Underground Station,940GZZLUNKP,159.5,1,1497,925,2.66,2027-01-01 19:33:33,292,46570.0
-metropolitan,Metropolitan,Northwood Underground Station,940GZZLUNOW,236.1,1,1268,1392,3.94,2027-01-01 19:33:33,325,76731.0
-metropolitan,Metropolitan,Northwood Hills Underground Station,940GZZLUNWH,251.6,1,1388,1396,4.19,2027-01-01 19:33:33,325,81756.0
-metropolitan,Metropolitan,Pinner Underground Station,940GZZLUPNR,265.2,1,1568,1411,4.42,2027-01-01 19:33:33,325,86193.0
-metropolitan,Metropolitan,Preston Road Underground Station,940GZZLUPRD,309.8,1,1708,2790,5.16,2027-01-01 19:33:33,343,106253.0
-metropolitan,Metropolitan,Rickmansworth Underground Station,940GZZLURKW,274.0,1,1340,779,4.57,2027-01-01 19:33:33,321,87958.0
-metropolitan,Metropolitan,Ruislip Manor Underground Station,940GZZLURSM,188.1,1,1162,1060,3.14,2027-01-01 19:33:33,300,56418.0
-metropolitan,Metropolitan,Ruislip Underground Station,940GZZLURSP,207.2,1,1282,1050,3.45,2027-01-01 19:33:33,300,62156.0
-metropolitan,Metropolitan,Rayners Lane Underground Station,940GZZLURYL,178.2,1,659,1117,2.97,2027-01-01 19:33:33,300,53461.0
-metropolitan,Metropolitan,Uxbridge Underground Station,940GZZLUUXB,193.9,1,1290,3241,3.23,2027-01-01 19:33:33,305,59153.0
-metropolitan,Metropolitan,Watford Underground Station,940GZZLUWAF,183.8,1,1598,1525,3.06,2027-01-01 19:33:33,347,63765.0
-metropolitan,Metropolitan,West Harrow Underground Station,940GZZLUWHW,183.4,1,1373,1148,3.06,2027-01-01 19:33:33,300,55026.0
-metropolitan,Metropolitan,Willesden Green Underground Station,940GZZLUWIG,469.0,3,1708,1512,7.82,2027-01-01 19:33:33,293,137415.0
-metropolitan,Metropolitan,Wembley Park Underground Station,940GZZLUWYP,286.6,1,1647,4316,4.78,2027-01-01 19:33:33,345,98893.0
-northern,Northern,Battersea Power Station Underground Station,940GZZBPSUST,145.6,1,1567,2407,2.43,2027-01-01 19:33:33,269,39161.0
-northern,Northern,Archway Underground Station,940GZZLUACY,96.0,1,639,3782,1.6,2027-01-01 19:33:33,299,28708.0
-northern,Northern,Angel Underground Station,940GZZLUAGL,93.2,1,1182,4413,1.55,2027-01-01 19:33:33,264,24608.0
-northern,Northern,Balham Underground Station,940GZZLUBLM,86.2,1,618,3428,1.44,2027-01-01 19:33:33,291,25093.0
-northern,Northern,Bank Underground Station,940GZZLUBNK,79.6,1,1023,4502,1.33,2027-01-01 19:33:33,264,21013.0
-northern,Northern,Borough Underground Station,940GZZLUBOR,74.4,1,843,4452,1.24,2027-01-01 19:33:33,269,20022.0
-northern,Northern,Burnt Oak Underground Station,940GZZLUBTK,132.3,1,975,2386,2.2,2027-01-01 19:33:33,306,40482.0
-northern,Northern,Brent Cross Underground Station,940GZZLUBTX,117.2,1,841,2963,1.95,2027-01-01 19:33:33,301,35292.0
-northern,Northern,Belsize Park Underground Station,940GZZLUBZP,112.8,1,1327,3638,1.88,2027-01-01 19:33:33,298,33614.0
-northern,Northern,Chalk Farm Underground Station,940GZZLUCFM,94.0,1,1147,3710,1.57,2027-01-01 19:33:33,297,27907.0
-northern,Northern,Charing Cross Underground Station,940GZZLUCHX,69.0,1,643,3602,1.15,2027-01-01 19:33:33,288,19858.0
-northern,Northern,Colindale Underground Station,940GZZLUCND,115.2,1,855,2523,1.92,2027-01-01 19:33:33,305,35135.0
-northern,Northern,Clapham Common Underground Station,940GZZLUCPC,78.2,1,724,3777,1.3,2027-01-01 19:33:33,289,22594.0
-northern,Northern,Clapham North Underground Station,940GZZLUCPN,90.1,1,724,3891,1.5,2027-01-01 19:33:33,286,25773.0
-northern,Northern,Clapham South Underground Station,940GZZLUCPS,87.6,1,604,3567,1.46,2027-01-01 19:33:33,291,25490.0
-northern,Northern,Colliers Wood Underground Station,940GZZLUCSD,93.0,1,666,2869,1.55,2027-01-01 19:33:33,294,27350.0
-northern,Northern,Camden Town Underground Station,940GZZLUCTN,47.8,1,643,7875,0.8,2027-01-01 19:33:33,298,14240.0
-northern,Northern,Elephant & Castle Underground Station,940GZZLUEAC,83.6,1,1699,4197,1.39,2027-01-01 19:33:33,269,22477.0
-northern,Northern,East Finchley Underground Station,940GZZLUEFY,70.7,1,823,3505,1.18,2027-01-01 19:33:33,303,21433.0
-northern,Northern,Edgware Underground Station,940GZZLUEGW,90.5,1,1154,4728,1.51,2027-01-01 19:33:33,307,27794.0
-northern,Northern,Embankment Underground Station,940GZZLUEMB,72.2,1,582,3531,1.2,2027-01-01 19:33:33,284,20515.0
-northern,Northern,Euston Underground Station,940GZZLUEUS,53.5,1,823,8086,0.89,2027-01-01 19:33:33,295,15795.0
-northern,Northern,Finchley Central Underground Station,940GZZLUFYC,60.5,1,944,3398,1.01,2027-01-01 19:33:33,304,18406.0
-northern,Northern,Goodge Street Underground Station,940GZZLUGDG,77.2,1,883,3912,1.29,2027-01-01 19:33:33,292,22538.0
-northern,Northern,Golders Green Underground Station,940GZZLUGGN,83.1,1,661,3396,1.38,2027-01-01 19:33:33,302,25094.0
-northern,Northern,High Barnet Underground Station,940GZZLUHBT,109.4,1,1323,6813,1.82,2027-01-01 19:33:33,308,33692.0
-northern,Northern,Hendon Central Underground Station,940GZZLUHCL,110.2,1,851,2773,1.84,2027-01-01 19:33:33,303,33379.0
-northern,Northern,Highgate Underground Station,940GZZLUHGT,78.1,1,819,3614,1.3,2027-01-01 19:33:33,300,23430.0
-northern,Northern,Hampstead Underground Station,940GZZLUHTD,99.9,1,1448,3447,1.66,2027-01-01 19:33:33,298,29773.0
-northern,Northern,Kennington Underground Station,940GZZLUKNG,47.9,1,844,7193,0.8,2027-01-01 19:33:33,289,13846.0
-northern,Northern,Kentish Town Underground Station,940GZZLUKSH,99.8,1,611,4050,1.66,2027-01-01 19:33:33,299,29844.0
-northern,Northern,King's Cross St. Pancras Underground Station,940GZZLUKSX,77.6,1,1002,4241,1.29,2027-01-01 19:33:33,264,20480.0
-northern,Northern,London Bridge Underground Station,940GZZLULNB,72.9,1,1332,4531,1.22,2027-01-01 19:33:33,264,19241.0
-northern,Northern,Leicester Square Underground Station,940GZZLULSQ,67.4,1,702,3666,1.12,2027-01-01 19:33:33,286,19285.0
-northern,Northern,Morden Underground Station,940GZZLUMDN,99.2,1,1025,7399,1.65,2027-01-01 19:33:33,297,29461.0
-northern,Northern,Moorgate Underground Station,940GZZLUMGT,66.3,1,1143,4496,1.1,2027-01-01 19:33:33,264,17501.0
-northern,Northern,Mill Hill East Underground Station,940GZZLUMHL,172.9,2,1433,605,2.88,2027-01-01 19:33:33,265,45831.0
-northern,Northern,Mornington Crescent Underground Station,940GZZLUMTC,74.8,1,672,3888,1.25,2027-01-01 19:33:33,296,22132.0
-northern,Northern,Old Street Underground Station,940GZZLUODS,81.9,1,1263,4479,1.36,2027-01-01 19:33:33,264,21631.0
-northern,Northern,Oval Underground Station,940GZZLUOVL,74.8,1,481,4221,1.25,2027-01-01 19:33:33,285,21321.0
-northern,Northern,Stockwell Underground Station,940GZZLUSKW,81.1,1,604,4004,1.35,2027-01-01 19:33:33,286,23200.0
-northern,Northern,South Wimbledon Underground Station,940GZZLUSWN,101.6,2,880,2555,1.69,2027-01-01 19:33:33,294,29879.0
-northern,Northern,Totteridge & Whetstone Underground Station,940GZZLUTAW,126.8,1,1714,2526,2.11,2027-01-01 19:33:33,306,38814.0
-northern,Northern,Tooting Bec Underground Station,940GZZLUTBC,82.2,1,722,3127,1.37,2027-01-01 19:33:33,291,23912.0
-northern,Northern,Tooting Broadway Underground Station,940GZZLUTBY,82.6,1,546,2975,1.38,2027-01-01 19:33:33,294,24274.0
-northern,Northern,Tottenham Court Road Underground Station,940GZZLUTCR,72.5,1,793,3816,1.21,2027-01-01 19:33:33,290,21037.0
-northern,Northern,Tufnell Park Underground Station,940GZZLUTFP,102.4,1,519,3965,1.71,2027-01-01 19:33:33,299,30619.0
-northern,Northern,West Finchley Underground Station,940GZZLUWFN,70.0,1,1473,2748,1.17,2027-01-01 19:33:33,304,21295.0
-northern,Northern,Waterloo Underground Station,940GZZLUWLO,77.7,1,664,3388,1.3,2027-01-01 19:33:33,284,22066.0
-northern,Northern,Woodside Park Underground Station,940GZZLUWOP,90.5,2,1533,2701,1.51,2027-01-01 19:33:33,304,27503.0
-northern,Northern,Warren Street Underground Station,940GZZLUWRR,75.9,1,913,3941,1.27,2027-01-01 19:33:33,293,22231.0
-northern,Northern,Nine Elms Underground Station,940GZZNEUGST,137.6,1,1447,1430,2.29,2027-01-01 19:33:33,270,37150.0
-piccadilly,Piccadilly,Acton Town Underground Station,940GZZLUACT,96.1,1,1391,6578,1.6,2027-01-01 19:33:33,279,26817.0
-piccadilly,Piccadilly,Alperton Underground Station,940GZZLUALP,208.0,2,1545,1011,3.47,2027-01-01 19:33:33,261,54278.0
-piccadilly,Piccadilly,Arnos Grove Underground Station,940GZZLUASG,125.5,1,1532,2724,2.09,2027-01-01 19:33:33,307,38521.0
-piccadilly,Piccadilly,Arsenal Underground Station,940GZZLUASL,181.7,1,1499,3623,3.03,2027-01-01 19:33:33,298,54143.0
-piccadilly,Piccadilly,Bounds Green Underground Station,940GZZLUBDS,181.7,2,1295,2805,3.03,2027-01-01 19:33:33,296,53770.0
-piccadilly,Piccadilly,Boston Manor Underground Station,940GZZLUBOS,148.2,1,907,2082,2.47,2027-01-01 19:33:33,276,40897.0
-piccadilly,Piccadilly,Barons Court Underground Station,940GZZLUBSC,137.7,1,1408,3880,2.3,2027-01-01 19:33:33,278,38288.0
-piccadilly,Piccadilly,Caledonian Road Underground Station,940GZZLUCAR,168.3,1,1741,3857,2.8,2027-01-01 19:33:33,298,50150.0
-piccadilly,Piccadilly,Covent Garden Underground Station,940GZZLUCGN,175.2,1,1817,3886,2.92,2027-01-01 19:33:33,289,50624.0
-piccadilly,Piccadilly,Cockfosters Underground Station,940GZZLUCKS,145.3,1,1498,5453,2.42,2027-01-01 19:33:33,331,48090.0
-piccadilly,Piccadilly,Eastcote Underground Station,940GZZLUEAE,499.6,4,1815,396,8.33,2027-01-01 19:33:33,210,104907.0
-piccadilly,Piccadilly,Ealing Common Underground Station,940GZZLUECM,254.7,1,1043,1223,4.24,2027-01-01 19:33:33,245,62390.0
-piccadilly,Piccadilly,Earl's Court Underground Station,940GZZLUECT,154.2,2,1721,3955,2.57,2027-01-01 19:33:33,282,43491.0
-piccadilly,Piccadilly,Finsbury Park Underground Station,940GZZLUFPK,153.7,1,1472,3535,2.56,2027-01-01 19:33:33,298,45788.0
-piccadilly,Piccadilly,Green Park Underground Station,940GZZLUGPK,165.1,1,1800,3771,2.75,2027-01-01 19:33:33,286,47229.0
-piccadilly,Piccadilly,Gloucester Road Underground Station,940GZZLUGTR,143.5,1,1648,3943,2.39,2027-01-01 19:33:33,283,40619.0
-piccadilly,Piccadilly,Holborn Underground Station,940GZZLUHBN,179.5,1,1843,3894,2.99,2027-01-01 19:33:33,290,52062.0
-piccadilly,Piccadilly,Hillingdon Underground Station,940GZZLUHGD,624.2,1,1805,332,10.4,2027-01-01 19:33:33,199,124220.0
-piccadilly,Piccadilly,Hatton Cross Underground Station,940GZZLUHNX,167.6,1,968,1650,2.79,2027-01-01 19:33:33,283,47417.0
-piccadilly,Piccadilly,Hyde Park Corner Underground Station,940GZZLUHPC,151.5,1,1623,3827,2.52,2027-01-01 19:33:33,284,43035.0
-piccadilly,Piccadilly,Heathrow Terminal 4 Underground Station,940GZZLUHR4,317.1,1,1345,623,5.28,2027-01-01 19:33:33,248,78648.0
-piccadilly,Piccadilly,Heathrow Terminal 5 Underground Station,940GZZLUHR5,16.6,1,52,77,0.28,2027-01-01 19:33:33,77,1281.0
-piccadilly,Piccadilly,Heathrow Terminals 2 & 3 Underground Station,940GZZLUHRC,278.1,1,1268,1055,4.64,2027-01-01 19:33:33,281,78159.0
-piccadilly,Piccadilly,Hammersmith (Dist&Picc Line) Underground Station,940GZZLUHSD,128.0,1,1805,4007,2.13,2027-01-01 19:33:33,281,35973.0
-piccadilly,Piccadilly,Hounslow Central Underground Station,940GZZLUHWC,165.4,1,1183,1847,2.76,2027-01-01 19:33:33,280,46300.0
-piccadilly,Piccadilly,Hounslow East Underground Station,940GZZLUHWE,142.0,1,1093,1892,2.37,2027-01-01 19:33:33,279,39616.0
-piccadilly,Piccadilly,Hounslow West Underground Station,940GZZLUHWT,141.8,1,1230,1766,2.36,2027-01-01 19:33:33,281,39859.0
-piccadilly,Piccadilly,Holloway Road Underground Station,940GZZLUHWY,176.4,1,1559,3742,2.94,2027-01-01 19:33:33,297,52395.0
-piccadilly,Piccadilly,Ickenham Underground Station,940GZZLUICK,623.4,1,1798,338,10.39,2027-01-01 19:33:33,202,125927.0
-piccadilly,Piccadilly,Knightsbridge Underground Station,940GZZLUKNB,152.3,1,1732,3803,2.54,2027-01-01 19:33:33,284,43267.0
-piccadilly,Piccadilly,King's Cross St. Pancras Underground Station,940GZZLUKSX,162.6,1,1781,3942,2.71,2027-01-01 19:33:33,298,48442.0
-piccadilly,Piccadilly,Leicester Square Underground Station,940GZZLULSQ,162.0,1,1830,3876,2.7,2027-01-01 19:33:33,288,46652.0
-piccadilly,Piccadilly,Manor House Underground Station,940GZZLUMRH,166.7,1,1651,3417,2.78,2027-01-01 19:33:33,299,49843.0
-piccadilly,Piccadilly,North Ealing Underground Station,940GZZLUNEN,218.4,1,939,1215,3.64,2027-01-01 19:33:33,245,53515.0
-piccadilly,Piccadilly,Northfields Underground Station,940GZZLUNFD,124.6,1,728,4331,2.08,2027-01-01 19:33:33,278,34629.0
-piccadilly,Piccadilly,Oakwood Underground Station,940GZZLUOAK,186.6,1,1696,1860,3.11,2027-01-01 19:33:33,303,56536.0
-piccadilly,Piccadilly,Osterley Underground Station,940GZZLUOSY,126.5,1,973,1951,2.11,2027-01-01 19:33:33,278,35165.0
-piccadilly,Piccadilly,Piccadilly Circus Underground Station,940GZZLUPCC,160.0,1,1827,3836,2.67,2027-01-01 19:33:33,286,45774.0
-piccadilly,Piccadilly,Park Royal Underground Station,940GZZLUPKR,146.1,2,734,1183,2.44,2027-01-01 19:33:33,247,36087.0
-piccadilly,Piccadilly,Ruislip Manor Underground Station,940GZZLURSM,515.2,1,1686,381,8.59,2027-01-01 19:33:33,211,108705.0
-piccadilly,Piccadilly,Ruislip Underground Station,940GZZLURSP,574.4,1,1806,365,9.57,2027-01-01 19:33:33,212,121779.0
-piccadilly,Piccadilly,Russell Square Underground Station,940GZZLURSQ,173.5,1,1831,3897,2.89,2027-01-01 19:33:33,289,50146.0
-piccadilly,Piccadilly,Ravenscourt Park Underground Station,940GZZLURVP,877.3,399,1641,7,14.62,2027-01-01 19:33:33,6,5264.0
-piccadilly,Piccadilly,Rayners Lane Underground Station,940GZZLURYL,342.0,1,1727,865,5.7,2027-01-01 19:33:33,266,90964.0
-piccadilly,Piccadilly,South Ealing Underground Station,940GZZLUSEA,121.8,1,667,4439,2.03,2027-01-01 19:33:33,280,34093.0
-piccadilly,Piccadilly,Southgate Underground Station,940GZZLUSGT,173.6,1,1712,2006,2.89,2027-01-01 19:33:33,304,52784.0
-piccadilly,Piccadilly,South Harrow Underground Station,940GZZLUSHH,252.3,2,1206,936,4.2,2027-01-01 19:33:33,266,67117.0
-piccadilly,Piccadilly,South Kensington Underground Station,940GZZLUSKS,137.6,1,1744,3984,2.29,2027-01-01 19:33:33,283,38947.0
-piccadilly,Piccadilly,Sudbury Hill Underground Station,940GZZLUSUH,225.7,2,1085,958,3.76,2027-01-01 19:33:33,265,59800.0
-piccadilly,Piccadilly,Sudbury Town Underground Station,940GZZLUSUT,201.5,2,985,982,3.36,2027-01-01 19:33:33,264,53183.0
-piccadilly,Piccadilly,Turnham Green Underground Station,940GZZLUTNG,153.6,2,1692,3928,2.56,2027-01-01 19:33:33,267,41018.0
-piccadilly,Piccadilly,Turnpike Lane Underground Station,940GZZLUTPN,162.3,3,1018,3209,2.7,2027-01-01 19:33:33,299,48531.0
-piccadilly,Piccadilly,Uxbridge Underground Station,940GZZLUUXB,398.8,1,1701,978,6.65,2027-01-01 19:33:33,227,90519.0
-piccadilly,Piccadilly,Wood Green Underground Station,940GZZLUWOG,176.0,1,1152,2989,2.93,2027-01-01 19:33:33,299,52634.0
-victoria,Victoria,Blackhorse Road Underground Station,940GZZLUBLR,133.1,1,1348,3020,2.22,2027-01-01 19:33:33,304,40453.0
-victoria,Victoria,Brixton Underground Station,940GZZLUBXN,93.2,1,718,6490,1.55,2027-01-01 19:33:33,324,30187.0
-victoria,Victoria,Euston Underground Station,940GZZLUEUS,79.0,1,493,3135,1.32,2027-01-01 19:33:33,299,23629.0
-victoria,Victoria,Finsbury Park Underground Station,940GZZLUFPK,91.5,1,793,3117,1.52,2027-01-01 19:33:33,300,27453.0
-victoria,Victoria,Green Park Underground Station,940GZZLUGPK,78.9,1,396,3201,1.32,2027-01-01 19:33:33,300,23662.0
-victoria,Victoria,Highbury & Islington Underground Station,940GZZLUHAI,76.0,1,673,3084,1.27,2027-01-01 19:33:33,299,22713.0
-victoria,Victoria,King's Cross St. Pancras Underground Station,940GZZLUKSX,66.1,1,553,3144,1.1,2027-01-01 19:33:33,299,19751.0
-victoria,Victoria,Oxford Circus Underground Station,940GZZLUOXC,77.7,1,489,3250,1.3,2027-01-01 19:33:33,298,23143.0
-victoria,Victoria,Pimlico Underground Station,940GZZLUPCO,83.6,1,695,3217,1.39,2027-01-01 19:33:33,296,24742.0
-victoria,Victoria,Stockwell Underground Station,940GZZLUSKW,96.3,1,868,3285,1.6,2027-01-01 19:33:33,297,28590.0
-victoria,Victoria,Seven Sisters Underground Station,940GZZLUSVS,104.4,1,1033,3060,1.74,2027-01-01 19:33:33,304,31740.0
-victoria,Victoria,Tottenham Hale Underground Station,940GZZLUTMH,113.4,2,1228,3002,1.89,2027-01-01 19:33:33,304,34463.0
-victoria,Victoria,Victoria Underground Station,940GZZLUVIC,102.8,1,947,3224,1.71,2027-01-01 19:33:33,302,31044.0
-victoria,Victoria,Vauxhall Underground Station,940GZZLUVXL,84.2,1,636,3232,1.4,2027-01-01 19:33:33,296,24925.0
-victoria,Victoria,Warren Street Underground Station,940GZZLUWRR,75.5,1,374,3144,1.26,2027-01-01 19:33:33,299,22577.0
-victoria,Victoria,Walthamstow Central Underground Station,940GZZLUWWL,118.5,1,1454,6045,1.98,2027-01-01 19:33:33,310,36735.0
-waterloo-city,Waterloo & City,Bank Underground Station,940GZZLUBNK,39.0,1,194,262,0.65,2027-01-01 19:33:33,145,5657.0
-waterloo-city,Waterloo & City,Waterloo Underground Station,940GZZLUWLO,44.1,1,181,117,0.74,2027-01-01 19:33:33,85,3752.0
+bakerloo,Bakerloo,Baker Street Underground Station,940GZZLUBST,246.0,1,1104,2594,4.1,2027-01-02 00:54:37,352,86575.0
+bakerloo,Bakerloo,Charing Cross Underground Station,940GZZLUCHX,354.3,1,1584,2441,5.9,2027-01-02 00:54:37,354,125407.0
+bakerloo,Bakerloo,Elephant & Castle Underground Station,940GZZLUEAC,249.0,1,1727,4107,4.15,2027-01-02 00:54:37,352,87638.0
+bakerloo,Bakerloo,Embankment Underground Station,940GZZLUEMB,391.5,1,1644,2349,6.52,2027-01-02 00:54:37,354,138576.0
+bakerloo,Bakerloo,Edgware Road (Bakerloo) Underground Station,940GZZLUERB,213.1,1,956,2629,3.55,2027-01-02 00:54:37,354,75432.0
+bakerloo,Bakerloo,Harrow & Wealdstone Underground Station,940GZZLUHAW,284.7,2,1795,700,4.74,2027-01-02 00:54:37,274,78008.0
+bakerloo,Bakerloo,Harlesden Underground Station,940GZZLUHSN,221.4,1,860,1496,3.69,2027-01-02 00:54:37,352,77940.0
+bakerloo,Bakerloo,Kenton Underground Station,940GZZLUKEN,271.0,1,1784,759,4.52,2027-01-02 00:54:37,279,75615.0
+bakerloo,Bakerloo,Kilburn Park Underground Station,940GZZLUKPK,111.9,1,1505,2901,1.86,2027-01-02 00:54:37,355,39735.0
+bakerloo,Bakerloo,Kensal Green Underground Station,940GZZLUKSL,187.8,3,1670,1689,3.13,2027-01-02 00:54:37,355,66675.0
+bakerloo,Bakerloo,Lambeth North Underground Station,940GZZLULBN,434.7,1,1658,2208,7.24,2027-01-02 00:54:37,350,152140.0
+bakerloo,Bakerloo,Maida Vale Underground Station,940GZZLUMVL,143.2,1,1625,2873,2.39,2027-01-02 00:54:37,355,50842.0
+bakerloo,Bakerloo,Marylebone Underground Station,940GZZLUMYB,221.5,1,983,2635,3.69,2027-01-02 00:54:37,354,78404.0
+bakerloo,Bakerloo,North Wembley Underground Station,940GZZLUNWY,298.9,1,1818,830,4.98,2027-01-02 00:54:37,281,83991.0
+bakerloo,Bakerloo,Oxford Circus Underground Station,940GZZLUOXC,287.8,1,1343,2520,4.8,2027-01-02 00:54:37,352,101297.0
+bakerloo,Bakerloo,Paddington Underground Station,940GZZLUPAC,173.9,1,1016,2676,2.9,2027-01-02 00:54:37,349,60705.0
+bakerloo,Bakerloo,Paddington (H&C Line)-Underground,940GZZLUPAH,141.2,12,373,39,2.35,2027-01-02 00:54:37,5,706.0
+bakerloo,Bakerloo,Piccadilly Circus Underground Station,940GZZLUPCC,317.7,1,1463,2494,5.3,2027-01-02 00:54:37,352,111845.0
+bakerloo,Bakerloo,Queen's Park Underground Station,940GZZLUQPS,74.9,1,1386,2983,1.25,2027-01-02 00:54:37,355,26580.0
+bakerloo,Bakerloo,Regent's Park Underground Station,940GZZLURGP,266.0,1,1223,2553,4.43,2027-01-02 00:54:37,352,93637.0
+bakerloo,Bakerloo,Stonebridge Park Underground Station,940GZZLUSGP,240.0,1,1271,1453,4.0,2027-01-02 00:54:37,352,84489.0
+bakerloo,Bakerloo,South Kenton Underground Station,940GZZLUSKT,300.0,1,1554,793,5.0,2027-01-02 00:54:37,280,83987.0
+bakerloo,Bakerloo,Willesden Junction Underground Station,940GZZLUWJN,162.2,1,980,1585,2.7,2027-01-02 00:54:37,353,57256.0
+bakerloo,Bakerloo,Warwick Avenue Underground Station,940GZZLUWKA,160.6,1,1686,2853,2.68,2027-01-02 00:54:37,355,57002.0
+bakerloo,Bakerloo,Waterloo Underground Station,940GZZLUWLO,404.0,1,1703,2324,6.73,2027-01-02 00:54:37,354,143024.0
+bakerloo,Bakerloo,Wembley Central Underground Station,940GZZLUWYC,297.6,1,1644,854,4.96,2027-01-02 00:54:37,284,84523.0
+central,Central,Barkingside Underground Station,940GZZLUBKE,209.8,1,1504,1325,3.5,2027-01-02 00:54:37,302,63367.0
+central,Central,Buckhurst Hill Underground Station,940GZZLUBKH,149.2,1,1029,1778,2.49,2027-01-02 00:54:37,305,45504.0
+central,Central,Bethnal Green Underground Station,940GZZLUBLG,116.7,1,1111,4731,1.94,2027-01-02 00:54:37,298,34789.0
+central,Central,Bond Street Underground Station,940GZZLUBND,101.2,1,1394,4322,1.69,2027-01-02 00:54:37,292,29546.0
+central,Central,Bank Underground Station,940GZZLUBNK,92.8,1,1471,4766,1.55,2027-01-02 00:54:37,294,27277.0
+central,Central,Chancery Lane Underground Station,940GZZLUCHL,109.1,1,1754,4586,1.82,2027-01-02 00:54:37,293,31977.0
+central,Central,Chigwell Underground Station,940GZZLUCWL,557.9,6,1796,213,9.3,2027-01-02 00:54:37,146,81459.0
+central,Central,Debden Underground Station,940GZZLUDBN,190.7,1,1389,1284,3.18,2027-01-02 00:54:37,293,55881.0
+central,Central,East Acton Underground Station,940GZZLUEAN,129.1,1,1685,2939,2.15,2027-01-02 00:54:37,299,38588.0
+central,Central,Ealing Broadway Underground Station,940GZZLUEBY,267.7,1,1596,1740,4.46,2027-01-02 00:54:37,300,80301.0
+central,Central,Epping Underground Station,940GZZLUEPG,200.4,1,1057,2304,3.34,2027-01-02 00:54:37,294,58915.0
+central,Central,Fairlop Underground Station,940GZZLUFLP,237.2,1,1292,1259,3.95,2027-01-02 00:54:37,302,71620.0
+central,Central,Greenford Underground Station,940GZZLUGFD,239.4,1,1571,1297,3.99,2027-01-02 00:54:37,281,67285.0
+central,Central,Grange Hill Underground Station,940GZZLUGGH,571.2,2,1795,218,9.52,2027-01-02 00:54:37,162,92535.0
+central,Central,Gants Hill Underground Station,940GZZLUGTH,174.2,1,1558,1673,2.9,2027-01-02 00:54:37,303,52770.0
+central,Central,Holborn Underground Station,940GZZLUHBN,101.0,1,1694,4574,1.68,2027-01-02 00:54:37,293,29583.0
+central,Central,Hanger Lane Underground Station,940GZZLUHGR,193.3,1,954,1415,3.22,2027-01-02 00:54:37,279,53926.0
+central,Central,Hainault Underground Station,940GZZLUHLT,205.3,1,1381,3775,3.42,2027-01-02 00:54:37,307,63028.0
+central,Central,Holland Park Underground Station,940GZZLUHPK,93.2,1,914,3896,1.55,2027-01-02 00:54:37,295,27492.0
+central,Central,Loughton Underground Station,940GZZLULGN,145.8,1,804,1798,2.43,2027-01-02 00:54:37,311,45335.0
+central,Central,Lancaster Gate Underground Station,940GZZLULGT,96.0,1,1154,4140,1.6,2027-01-02 00:54:37,293,28120.0
+central,Central,Liverpool Street Underground Station,940GZZLULVT,86.0,1,1290,4765,1.43,2027-01-02 00:54:37,297,25548.0
+central,Central,Leyton Underground Station,940GZZLULYN,90.7,1,1181,4218,1.51,2027-01-02 00:54:37,300,27203.0
+central,Central,Leytonstone Underground Station,940GZZLULYS,84.3,1,1121,4277,1.4,2027-01-02 00:54:37,302,25467.0
+central,Central,Marble Arch Underground Station,940GZZLUMBA,93.6,1,1334,4303,1.56,2027-01-02 00:54:37,294,27513.0
+central,Central,Mile End Underground Station,940GZZLUMED,135.7,1,930,4581,2.26,2027-01-02 00:54:37,299,40574.0
+central,Central,North Acton Underground Station,940GZZLUNAN,135.2,1,1374,3082,2.25,2027-01-02 00:54:37,298,40279.0
+central,Central,Newbury Park Underground Station,940GZZLUNBP,179.7,1,1738,1555,2.99,2027-01-02 00:54:37,303,54447.0
+central,Central,Notting Hill Gate Underground Station,940GZZLUNHG,83.0,1,974,3970,1.38,2027-01-02 00:54:37,294,24405.0
+central,Central,Northolt Underground Station,940GZZLUNHT,214.5,1,1305,1241,3.58,2027-01-02 00:54:37,281,60273.0
+central,Central,Oxford Circus Underground Station,940GZZLUOXC,97.0,1,1454,4363,1.62,2027-01-02 00:54:37,292,28329.0
+central,Central,Perivale Underground Station,940GZZLUPVL,200.5,1,1073,1340,3.34,2027-01-02 00:54:37,279,55939.0
+central,Central,Queensway Underground Station,940GZZLUQWY,92.1,1,1093,4092,1.54,2027-01-02 00:54:37,294,27078.0
+central,Central,Redbridge Underground Station,940GZZLURBG,171.6,1,1097,1715,2.86,2027-01-02 00:54:37,300,51478.0
+central,Central,Ruislip Gardens Underground Station,940GZZLURSG,274.7,1,1481,1058,4.58,2027-01-02 00:54:37,285,78276.0
+central,Central,Roding Valley Underground Station,940GZZLURVY,418.9,1,1813,253,6.98,2027-01-02 00:54:37,157,65774.0
+central,Central,Shepherd's Bush (Central) Underground Station,940GZZLUSBC,92.7,1,793,3753,1.55,2027-01-02 00:54:37,295,27344.0
+central,Central,Snaresbrook Underground Station,940GZZLUSNB,171.5,1,1214,2190,2.86,2027-01-02 00:54:37,304,52126.0
+central,Central,St. Paul's Underground Station,940GZZLUSPU,95.4,1,1350,4624,1.59,2027-01-02 00:54:37,292,27852.0
+central,Central,South Ruislip Underground Station,940GZZLUSRP,246.1,2,1319,1077,4.1,2027-01-02 00:54:37,284,69902.0
+central,Central,Stratford Underground Station,940GZZLUSTD,86.9,1,1001,4386,1.45,2027-01-02 00:54:37,299,25981.0
+central,Central,South Woodford Underground Station,940GZZLUSWF,167.2,1,1267,2123,2.79,2027-01-02 00:54:37,305,51006.0
+central,Central,Tottenham Court Road Underground Station,940GZZLUTCR,103.1,1,1574,4446,1.72,2027-01-02 00:54:37,292,30091.0
+central,Central,Theydon Bois Underground Station,940GZZLUTHB,158.2,1,1077,1198,2.64,2027-01-02 00:54:37,293,46342.0
+central,Central,White City Underground Station,940GZZLUWCY,69.4,1,1075,4421,1.16,2027-01-02 00:54:37,307,21316.0
+central,Central,Woodford Underground Station,940GZZLUWOF,113.7,1,1448,2247,1.9,2027-01-02 00:54:37,324,36840.0
+central,Central,West Ruislip Underground Station,940GZZLUWRP,245.6,1,1661,1991,4.09,2027-01-02 00:54:37,286,70246.0
+central,Central,Wanstead Underground Station,940GZZLUWSD,170.9,1,1329,1815,2.85,2027-01-02 00:54:37,299,51111.0
+central,Central,West Acton Underground Station,940GZZLUWTA,319.4,2,1712,882,5.32,2027-01-02 00:54:37,296,94540.0
+circle,Circle,Aldgate Underground Station,940GZZLUALD,219.9,1,1616,1326,3.66,2027-01-02 00:54:37,260,57168.0
+circle,Circle,Barbican Underground Station,940GZZLUBBN,341.2,2,1755,985,5.69,2027-01-02 00:54:37,258,88036.0
+circle,Circle,Blackfriars Underground Station,940GZZLUBKF,309.6,1,1711,1230,5.16,2027-01-02 00:54:37,260,80501.0
+circle,Circle,Baker Street Underground Station,940GZZLUBST,365.4,1,1452,975,6.09,2027-01-02 00:54:37,251,91726.0
+circle,Circle,Bayswater Underground Station,940GZZLUBWT,705.2,220,1637,511,11.75,2027-01-02 00:54:37,244,172080.0
+circle,Circle,Cannon Street Underground Station,940GZZLUCST,237.3,3,1532,1265,3.96,2027-01-02 00:54:37,259,61451.0
+circle,Circle,Embankment Underground Station,940GZZLUEMB,189.5,1,1504,1157,3.16,2027-01-02 00:54:37,243,46056.0
+circle,Circle,Edgware Road (Circle Line) Underground Station,940GZZLUERC,334.8,2,1331,962,5.58,2027-01-02 00:54:37,250,83691.0
+circle,Circle,Euston Square Underground Station,940GZZLUESQ,347.5,6,1752,953,5.79,2027-01-02 00:54:37,256,88957.0
+circle,Circle,Fulham Broadway Underground Station,940GZZLUFBY,767.0,767,767,1,12.78,2027-01-02 00:54:37,1,767.0
+circle,Circle,Farringdon Underground Station,940GZZLUFCN,352.7,1,1635,951,5.88,2027-01-02 00:54:37,257,90653.0
+circle,Circle,Goldhawk Road Underground Station,940GZZLUGHK,262.6,1,836,261,4.38,2027-01-02 00:54:37,206,54093.0
+circle,Circle,Great Portland Street Underground Station,940GZZLUGPS,350.1,1,1737,953,5.84,2027-01-02 00:54:37,254,88928.0
+circle,Circle,Gloucester Road Underground Station,940GZZLUGTR,194.2,1,649,919,3.24,2027-01-02 00:54:37,245,47588.0
+circle,Circle,High Street Kensington Underground Station,940GZZLUHSK,261.8,1,1764,954,4.36,2027-01-02 00:54:37,258,67554.0
+circle,Circle,King's Cross St. Pancras Underground Station,940GZZLUKSX,343.3,2,1730,954,5.72,2027-01-02 00:54:37,256,87889.0
+circle,Circle,Ladbroke Grove Underground Station,940GZZLULAD,319.3,6,1136,370,5.32,2027-01-02 00:54:37,230,73450.0
+circle,Circle,Latimer Road Underground Station,940GZZLULRD,300.3,2,1076,348,5.0,2027-01-02 00:54:37,228,68475.0
+circle,Circle,Liverpool Street Underground Station,940GZZLULVT,361.1,6,1688,697,6.02,2027-01-02 00:54:37,259,93513.0
+circle,Circle,Moorgate Underground Station,940GZZLUMGT,353.4,2,1628,765,5.89,2027-01-02 00:54:37,259,91523.0
+circle,Circle,Monument Underground Station,940GZZLUMMT,249.0,2,1471,1295,4.15,2027-01-02 00:54:37,259,64487.0
+circle,Circle,Mansion House Underground Station,940GZZLUMSH,240.5,1,1592,1281,4.01,2027-01-02 00:54:37,260,62518.0
+circle,Circle,Notting Hill Gate Underground Station,940GZZLUNHG,620.6,130,1517,566,10.34,2027-01-02 00:54:37,245,152053.0
+circle,Circle,Paddington Underground Station,940GZZLUPAC,208.5,1,549,195,3.48,2027-01-02 00:54:37,177,36906.0
+circle,Circle,Paddington (H&C Line)-Underground,940GZZLUPAH,331.8,1,1369,505,5.53,2027-01-02 00:54:37,237,78648.0
+circle,Circle,Royal Oak Underground Station,940GZZLURYO,1302.0,1302,1302,1,21.7,2027-01-02 00:54:37,1,1302.0
+circle,Circle,Shepherd's Bush Market Underground Station,940GZZLUSBM,268.1,2,901,289,4.47,2027-01-02 00:54:37,215,57651.0
+circle,Circle,St. James's Park Underground Station,940GZZLUSJP,199.4,1,1684,1066,3.32,2027-01-02 00:54:37,244,48647.0
+circle,Circle,South Kensington Underground Station,940GZZLUSKS,187.6,1,762,946,3.13,2027-01-02 00:54:37,245,45961.0
+circle,Circle,Sloane Square Underground Station,940GZZLUSSQ,241.5,1,1140,949,4.03,2027-01-02 00:54:37,245,59162.0
+circle,Circle,Temple Underground Station,940GZZLUTMP,224.7,1,1753,1189,3.74,2027-01-02 00:54:37,252,56627.0
+circle,Circle,Tower Hill Underground Station,940GZZLUTWH,201.2,2,1534,1330,3.35,2027-01-02 00:54:37,261,52515.0
+circle,Circle,Victoria Underground Station,940GZZLUVIC,199.6,1,1029,1026,3.33,2027-01-02 00:54:37,244,48695.0
+circle,Circle,Wood Lane Underground Station,940GZZLUWLA,275.0,1,962,322,4.58,2027-01-02 00:54:37,227,62422.0
+circle,Circle,Westminster Underground Station,940GZZLUWSM,215.0,1,1624,1086,3.58,2027-01-02 00:54:37,243,52245.0
+circle,Circle,Westbourne Park Underground Station,940GZZLUWSP,312.2,2,1257,410,5.2,2027-01-02 00:54:37,235,73362.0
+district,District,Acton Town Underground Station,940GZZLUACT,181.0,1,991,458,3.02,2027-01-02 00:54:37,225,40734.0
+district,District,Aldgate East Underground Station,940GZZLUADE,131.2,1,1402,2555,2.19,2027-01-02 00:54:37,283,37118.0
+district,District,Bromley-by-Bow Underground Station,940GZZLUBBB,135.6,1,908,2589,2.26,2027-01-02 00:54:37,288,39052.0
+district,District,Becontree Underground Station,940GZZLUBEC,167.9,1,1270,1782,2.8,2027-01-02 00:54:37,292,49019.0
+district,District,Blackfriars Underground Station,940GZZLUBKF,114.5,1,1244,2685,1.91,2027-01-02 00:54:37,271,31021.0
+district,District,Barking Underground Station,940GZZLUBKG,104.2,1,866,3413,1.74,2027-01-02 00:54:37,294,30644.0
+district,District,Barons Court Underground Station,940GZZLUBSC,159.3,1,1187,1219,2.66,2027-01-02 00:54:37,277,44139.0
+district,District,Bow Road Underground Station,940GZZLUBWR,136.4,1,789,2561,2.27,2027-01-02 00:54:37,286,39015.0
+district,District,Cannon Street Underground Station,940GZZLUCST,101.6,1,1424,2774,1.69,2027-01-02 00:54:37,272,27637.0
+district,District,Chiswick Park Underground Station,940GZZLUCWP,206.2,2,1032,428,3.44,2027-01-02 00:54:37,227,46810.0
+district,District,Dagenham East Underground Station,940GZZLUDGE,168.1,1,1028,1697,2.8,2027-01-02 00:54:37,294,49418.0
+district,District,Dagenham Heathway Underground Station,940GZZLUDGY,168.7,1,908,1739,2.81,2027-01-02 00:54:37,294,49595.0
+district,District,Ealing Broadway Underground Station,940GZZLUEBY,209.5,1,1412,1556,3.49,2027-01-02 00:54:37,256,53642.0
+district,District,Ealing Common Underground Station,940GZZLUECM,248.2,3,1172,470,4.14,2027-01-02 00:54:37,232,57591.0
+district,District,Earl's Court Underground Station,940GZZLUECT,194.1,1,1488,1185,3.24,2027-01-02 00:54:37,269,52203.0
+district,District,East Ham Underground Station,940GZZLUEHM,142.0,1,1329,2695,2.37,2027-01-02 00:54:37,290,41166.0
+district,District,Embankment Underground Station,940GZZLUEMB,103.1,1,1709,2543,1.72,2027-01-02 00:54:37,271,27944.0
+district,District,Elm Park Underground Station,940GZZLUEPK,187.0,1,1120,1525,3.12,2027-01-02 00:54:37,295,55170.0
+district,District,East Putney Underground Station,940GZZLUEPY,163.9,1,1680,1413,2.73,2027-01-02 00:54:37,291,47709.0
+district,District,Edgware Road (Circle Line) Underground Station,940GZZLUERC,250.1,1,1729,670,4.17,2027-01-02 00:54:37,268,67029.0
+district,District,Fulham Broadway Underground Station,940GZZLUFBY,162.7,1,772,1561,2.71,2027-01-02 00:54:37,289,47015.0
+district,District,Gunnersbury Underground Station,940GZZLUGBY,112.0,1,912,359,1.87,2027-01-02 00:54:37,211,23626.0
+district,District,Gloucester Road Underground Station,940GZZLUGTR,117.3,1,1089,1942,1.95,2027-01-02 00:54:37,258,30272.0
+district,District,Hornchurch Underground Station,940GZZLUHCH,181.9,1,1239,1506,3.03,2027-01-02 00:54:37,295,53669.0
+district,District,Hammersmith (Dist&Picc Line) Underground Station,940GZZLUHSD,142.5,1,1128,1219,2.38,2027-01-02 00:54:37,278,39618.0
+district,District,High Street Kensington Underground Station,940GZZLUHSK,189.6,1,1231,1199,3.16,2027-01-02 00:54:37,275,52134.0
+district,District,Kensington (Olympia) Underground Station,940GZZLUKOY,369.4,1,1772,73,6.16,2027-01-02 00:54:37,57,21058.0
+district,District,Kew Gardens Underground Station,940GZZLUKWG,124.5,1,929,364,2.08,2027-01-02 00:54:37,209,26029.0
+district,District,Mile End Underground Station,940GZZLUMED,132.7,1,729,2550,2.21,2027-01-02 00:54:37,286,37964.0
+district,District,Monument Underground Station,940GZZLUMMT,113.7,1,1484,2881,1.9,2027-01-02 00:54:37,272,30922.0
+district,District,Mansion House Underground Station,940GZZLUMSH,93.6,1,1304,2736,1.56,2027-01-02 00:54:37,272,25463.0
+district,District,Paddington Underground Station,940GZZLUPAC,248.9,1,1740,922,4.15,2027-01-02 00:54:37,259,64474.0
+district,District,Plaistow Underground Station,940GZZLUPLW,133.5,1,1258,2685,2.22,2027-01-02 00:54:37,289,38587.0
+district,District,Parsons Green Underground Station,940GZZLUPSG,152.8,1,1260,1431,2.55,2027-01-02 00:54:37,294,44919.0
+district,District,Putney Bridge Underground Station,940GZZLUPYB,171.4,1,1559,1374,2.86,2027-01-02 00:54:37,293,50213.0
+district,District,Richmond Underground Station,940GZZLURMD,78.5,1,952,1940,1.31,2027-01-02 00:54:37,280,21968.0
+district,District,Ravenscourt Park Underground Station,940GZZLURVP,118.3,1,947,1226,1.97,2027-01-02 00:54:37,278,32875.0
+district,District,Stamford Brook Underground Station,940GZZLUSFB,94.9,1,827,1203,1.58,2027-01-02 00:54:37,279,26474.0
+district,District,Southfields Underground Station,940GZZLUSFS,138.8,1,1342,1549,2.31,2027-01-02 00:54:37,286,39692.0
+district,District,Stepney Green Underground Station,940GZZLUSGN,122.1,1,759,2558,2.03,2027-01-02 00:54:37,285,34806.0
+district,District,St. James's Park Underground Station,940GZZLUSJP,98.1,1,1432,2297,1.64,2027-01-02 00:54:37,257,25208.0
+district,District,South Kensington Underground Station,940GZZLUSKS,102.0,1,1029,1996,1.7,2027-01-02 00:54:37,258,26309.0
+district,District,Sloane Square Underground Station,940GZZLUSSQ,115.1,1,1170,2139,1.92,2027-01-02 00:54:37,260,29920.0
+district,District,Temple Underground Station,940GZZLUTMP,106.7,1,1125,2577,1.78,2027-01-02 00:54:37,271,28925.0
+district,District,Turnham Green Underground Station,940GZZLUTNG,125.2,1,767,789,2.09,2027-01-02 00:54:37,264,33066.0
+district,District,Tower Hill Underground Station,940GZZLUTWH,113.7,1,1605,2930,1.9,2027-01-02 00:54:37,282,32069.0
+district,District,Upminster Bridge Underground Station,940GZZLUUPB,209.0,1,1786,1529,3.48,2027-01-02 00:54:37,298,62279.0
+district,District,Upton Park Underground Station,940GZZLUUPK,144.6,1,1268,2625,2.41,2027-01-02 00:54:37,290,41920.0
+district,District,Upminster Underground Station,940GZZLUUPM,195.2,1,1262,2896,3.25,2027-01-02 00:54:37,297,57971.0
+district,District,Upney Underground Station,940GZZLUUPY,165.7,1,1090,1867,2.76,2027-01-02 00:54:37,291,48227.0
+district,District,Victoria Underground Station,940GZZLUVIC,101.3,1,1311,2254,1.69,2027-01-02 00:54:37,258,26139.0
+district,District,West Brompton Underground Station,940GZZLUWBN,169.0,2,1441,1390,2.82,2027-01-02 00:54:37,287,48509.0
+district,District,West Ham Underground Station,940GZZLUWHM,134.6,1,1318,2590,2.24,2027-01-02 00:54:37,289,38885.0
+district,District,Wimbledon Underground Station,940GZZLUWIM,93.3,1,904,5786,1.56,2027-01-02 00:54:37,308,28749.0
+district,District,Wimbledon Park Underground Station,940GZZLUWIP,138.8,1,1462,1693,2.31,2027-01-02 00:54:37,300,41643.0
+district,District,West Kensington Underground Station,940GZZLUWKN,158.3,1,1307,1219,2.64,2027-01-02 00:54:37,276,43694.0
+district,District,Whitechapel Underground Station,940GZZLUWPL,117.3,1,1582,2646,1.95,2027-01-02 00:54:37,285,33442.0
+district,District,Westminster Underground Station,940GZZLUWSM,102.3,1,1589,2395,1.7,2027-01-02 00:54:37,258,26400.0
+elizabeth,Elizabeth line,Abbey Wood (London) Rail Station,910GABWD,186.8,1,7096,6004,3.11,2027-01-02 00:54:37,259,48390.0
+elizabeth,Elizabeth line,Abbey Wood,910GABWDXR,242.2,1,7096,5921,4.04,2027-01-02 00:54:37,259,62734.0
+elizabeth,Elizabeth line,Acton Main Line Rail Station,910GACTONML,414.9,7,6624,3598,6.92,2027-01-02 00:54:37,242,100399.0
+elizabeth,Elizabeth line,Burnham (Berks) Rail Station,910GBNHAM,522.9,1,5846,3327,8.72,2027-01-02 00:54:37,244,127591.0
+elizabeth,Elizabeth line,Bond Street,910GBONDST,181.0,1,5967,16439,3.02,2027-01-02 00:54:37,264,47776.0
+elizabeth,Elizabeth line,Brentwood Rail Station,910GBRTWOOD,460.0,1,7196,7647,7.67,2027-01-02 00:54:37,309,142147.0
+elizabeth,Elizabeth line,Canary Wharf,910GCANWHRF,283.3,2,6633,8186,4.72,2027-01-02 00:54:37,265,75063.0
+elizabeth,Elizabeth line,Chadwell Heath Rail Station,910GCHDWLHT,342.0,1,7039,8092,5.7,2027-01-02 00:54:37,274,93720.0
+elizabeth,Elizabeth line,Custom House Rail Station,910GCUSTMHS,297.0,1,7046,8192,4.95,2027-01-02 00:54:37,266,78997.0
+elizabeth,Elizabeth line,Ealing Broadway Rail Station,910GEALINGB,465.7,2,7124,8852,7.76,2027-01-02 00:54:37,274,127606.0
+elizabeth,Elizabeth line,Farringdon Rail Station,910GFRNDNLT,187.7,1,5787,16266,3.13,2027-01-02 00:54:37,262,49174.0
+elizabeth,Elizabeth line,Farringdon,910GFRNDXR,187.0,1,5787,16197,3.12,2027-01-02 00:54:37,262,48995.0
+elizabeth,Elizabeth line,Forest Gate Rail Station,910GFRSTGT,283.4,1,6984,8101,4.72,2027-01-02 00:54:37,268,75940.0
+elizabeth,Elizabeth line,Gidea Park Rail Station,910GGIDEAPK,287.5,1,7174,8095,4.79,2027-01-02 00:54:37,300,86254.0
+elizabeth,Elizabeth line,Goodmayes Rail Station,910GGODMAYS,314.2,2,7159,8132,5.24,2027-01-02 00:54:37,274,86080.0
+elizabeth,Elizabeth line,Hanwell Rail Station,910GHANWELL,435.0,3,7104,3521,7.25,2027-01-02 00:54:37,239,103964.0
+elizabeth,Elizabeth line,Hayes & Harlington Rail Station,910GHAYESAH,318.8,1,7054,8590,5.31,2027-01-02 00:54:37,266,84799.0
+elizabeth,Elizabeth line,Harold Wood Rail Station,910GHRLDWOD,393.8,2,7174,7635,6.56,2027-01-02 00:54:37,304,119722.0
+elizabeth,Elizabeth line,Heathrow Terminals 2 & 3 Rail Station,910GHTRWAPT,446.0,2,6979,5204,7.43,2027-01-02 00:54:37,263,117288.0
+elizabeth,Elizabeth line,Heathrow Terminal 4 Rail Station,910GHTRWTM4,400.3,1,6813,2290,6.67,2027-01-02 00:54:37,250,100082.0
+elizabeth,Elizabeth line,Heathrow Terminal 5 Rail Station,910GHTRWTM5,554.8,1,7084,1272,9.25,2027-01-02 00:54:37,250,138710.0
+elizabeth,Elizabeth line,Ilford Rail Station,910GILFORD,290.3,1,6564,8092,4.84,2027-01-02 00:54:37,270,78376.0
+elizabeth,Elizabeth line,Iver Rail Station,910GIVER,590.5,5,6573,2407,9.84,2027-01-02 00:54:37,253,149385.0
+elizabeth,Elizabeth line,Langley (Berks) Rail Station,910GLANGLEY,511.6,2,6753,3256,8.53,2027-01-02 00:54:37,254,129937.0
+elizabeth,Elizabeth line,London Liverpool Street Rail Station,910GLIVST,90.4,1,4402,14160,1.51,2027-01-02 00:54:37,278,25119.0
+elizabeth,Elizabeth line,Liverpool Street,910GLIVSTLL,105.8,1,4402,14092,1.76,2027-01-02 00:54:37,278,29400.0
+elizabeth,Elizabeth line,Manor Park Rail Station,910GMANRPK,260.3,1,6744,8113,4.34,2027-01-02 00:54:37,270,70274.0
+elizabeth,Elizabeth line,Maidenhead Rail Station,910GMDNHEAD,390.6,1,6393,3080,6.51,2027-01-02 00:54:37,260,101568.0
+elizabeth,Elizabeth line,Maryland Rail Station,910GMRYLAND,305.9,1,7104,8092,5.1,2027-01-02 00:54:37,267,81669.0
+elizabeth,Elizabeth line,Paddington,910GPADTLL,121.1,1,5662,14125,2.02,2027-01-02 00:54:37,282,34158.0
+elizabeth,Elizabeth line,London Paddington Rail Station,910GPADTON,120.7,1,5662,14635,2.01,2027-01-02 00:54:37,282,34028.0
+elizabeth,Elizabeth line,Reading Rail Station,910GRDNGSTN,604.7,1,7102,1430,10.08,2027-01-02 00:54:37,237,143315.0
+elizabeth,Elizabeth line,Romford Rail Station,910GROMFORD,343.4,1,7121,8310,5.72,2027-01-02 00:54:37,297,102003.0
+elizabeth,Elizabeth line,Shenfield Rail Station,910GSHENFLD,258.7,1,6802,5227,4.31,2027-01-02 00:54:37,299,77337.0
+elizabeth,Elizabeth line,Slough Rail Station,910GSLOUGH,473.2,4,6813,3420,7.89,2027-01-02 00:54:37,255,120664.0
+elizabeth,Elizabeth line,Stratford (London) Rail Station,910GSTFD,206.1,1,3922,8373,3.44,2027-01-02 00:54:37,281,57919.0
+elizabeth,Elizabeth line,Southall Rail Station,910GSTHALL,395.5,2,7129,7254,6.59,2027-01-02 00:54:37,269,106399.0
+elizabeth,Elizabeth line,Seven Kings Rail Station,910GSVNKNGS,295.6,1,7113,8110,4.93,2027-01-02 00:54:37,272,80404.0
+elizabeth,Elizabeth line,Taplow Rail Station,910GTAPLOW,656.2,6,7164,2212,10.94,2027-01-02 00:54:37,244,160106.0
+elizabeth,Elizabeth line,Tottenham Court Road,910GTOTCTRD,179.1,2,5967,16416,2.98,2027-01-02 00:54:37,262,46927.0
+elizabeth,Elizabeth line,Twyford Rail Station,910GTWYFORD,705.6,3,6147,2198,11.76,2027-01-02 00:54:37,244,172162.0
+elizabeth,Elizabeth line,Whitechapel Rail Station,910GWCHAPEL,225.0,1,6926,16420,3.75,2027-01-02 00:54:37,268,60304.0
+elizabeth,Elizabeth line,Whitechapel,910GWCHAPXR,225.5,1,6926,16217,3.76,2027-01-02 00:54:37,268,60438.0
+elizabeth,Elizabeth line,West Drayton Rail Station,910GWDRYTON,439.4,1,6566,3445,7.32,2027-01-02 00:54:37,254,111599.0
+elizabeth,Elizabeth line,West Ealing Rail Station,910GWEALING,457.1,1,6984,4943,7.62,2027-01-02 00:54:37,240,109703.0
+elizabeth,Elizabeth line,Woolwich,910GWOLWXR,276.3,2,6806,8162,4.61,2027-01-02 00:54:37,267,73772.0
+hammersmith-city,Hammersmith & City,Aldgate East Underground Station,940GZZLUADE,343.4,2,1843,531,5.72,2027-01-02 00:54:37,130,44636.0
+hammersmith-city,Hammersmith & City,Aldgate Underground Station,940GZZLUALD,235.9,4,1547,647,3.93,2027-01-02 00:54:37,122,28781.0
+hammersmith-city,Hammersmith & City,Bromley-by-Bow Underground Station,940GZZLUBBB,354.2,2,1581,641,5.9,2027-01-02 00:54:37,139,49233.0
+hammersmith-city,Hammersmith & City,Barbican Underground Station,940GZZLUBBN,154.6,2,570,1343,2.58,2027-01-02 00:54:37,129,19940.0
+hammersmith-city,Hammersmith & City,Blackfriars Underground Station,940GZZLUBKF,975.2,18,1831,130,16.25,2027-01-02 00:54:37,112,109217.0
+hammersmith-city,Hammersmith & City,Barking Underground Station,940GZZLUBKG,222.3,3,1570,909,3.7,2027-01-02 00:54:37,143,31796.0
+hammersmith-city,Hammersmith & City,Baker Street Underground Station,940GZZLUBST,166.1,1,1384,1163,2.77,2027-01-02 00:54:37,133,22096.0
+hammersmith-city,Hammersmith & City,Bow Road Underground Station,940GZZLUBWR,349.8,3,1750,643,5.83,2027-01-02 00:54:37,139,48616.0
+hammersmith-city,Hammersmith & City,Bayswater Underground Station,940GZZLUBWT,338.4,1,1304,499,5.64,2027-01-02 00:54:37,133,45010.0
+hammersmith-city,Hammersmith & City,Cannon Street Underground Station,940GZZLUCST,903.2,29,1802,147,15.05,2027-01-02 00:54:37,113,102064.0
+hammersmith-city,Hammersmith & City,East Ham Underground Station,940GZZLUEHM,256.6,4,1751,750,4.28,2027-01-02 00:54:37,143,36687.0
+hammersmith-city,Hammersmith & City,Embankment Underground Station,940GZZLUEMB,1048.8,232,1774,101,17.48,2027-01-02 00:54:37,96,100683.0
+hammersmith-city,Hammersmith & City,Edgware Road (Circle Line) Underground Station,940GZZLUERC,61.1,1,1265,1334,1.02,2027-01-02 00:54:37,134,8193.0
+hammersmith-city,Hammersmith & City,Euston Square Underground Station,940GZZLUESQ,161.4,2,689,1163,2.69,2027-01-02 00:54:37,132,21299.0
+hammersmith-city,Hammersmith & City,Farringdon Underground Station,940GZZLUFCN,149.2,3,689,1302,2.49,2027-01-02 00:54:37,128,19104.0
+hammersmith-city,Hammersmith & City,Finchley Road Underground Station,940GZZLUFYR,1100.1,562,1711,259,18.33,2027-01-02 00:54:37,119,130910.0
+hammersmith-city,Hammersmith & City,Goldhawk Road Underground Station,940GZZLUGHK,151.0,2,566,756,2.52,2027-01-02 00:54:37,133,20083.0
+hammersmith-city,Hammersmith & City,Great Portland Street Underground Station,940GZZLUGPS,170.9,1,630,1128,2.85,2027-01-02 00:54:37,132,22557.0
+hammersmith-city,Hammersmith & City,Gloucester Road Underground Station,940GZZLUGTR,702.1,10,1598,16,11.7,2027-01-02 00:54:37,15,10531.0
+hammersmith-city,Hammersmith & City,Hammersmith (H&C Line) Underground Station,940GZZLUHSC,94.1,1,627,2012,1.57,2027-01-02 00:54:37,136,12798.0
+hammersmith-city,Hammersmith & City,High Street Kensington Underground Station,940GZZLUHSK,949.8,17,1700,237,15.83,2027-01-02 00:54:37,135,128229.0
+hammersmith-city,Hammersmith & City,King's Cross St. Pancras Underground Station,940GZZLUKSX,149.2,2,810,1204,2.49,2027-01-02 00:54:37,131,19546.0
+hammersmith-city,Hammersmith & City,Ladbroke Grove Underground Station,940GZZLULAD,149.5,4,587,838,2.49,2027-01-02 00:54:37,132,19740.0
+hammersmith-city,Hammersmith & City,Latimer Road Underground Station,940GZZLULRD,138.8,4,563,828,2.31,2027-01-02 00:54:37,132,18316.0
+hammersmith-city,Hammersmith & City,Liverpool Street Underground Station,940GZZLULVT,147.2,4,483,1272,2.45,2027-01-02 00:54:37,129,18995.0
+hammersmith-city,Hammersmith & City,Mile End Underground Station,940GZZLUMED,401.2,4,1760,639,6.69,2027-01-02 00:54:37,138,55372.0
+hammersmith-city,Hammersmith & City,Moorgate Underground Station,940GZZLUMGT,123.8,2,529,1340,2.06,2027-01-02 00:54:37,128,15846.0
+hammersmith-city,Hammersmith & City,Monument Underground Station,940GZZLUMMT,863.3,28,1810,162,14.39,2027-01-02 00:54:37,117,101009.0
+hammersmith-city,Hammersmith & City,Mansion House Underground Station,940GZZLUMSH,902.3,7,1712,136,15.04,2027-01-02 00:54:37,112,101062.0
+hammersmith-city,Hammersmith & City,Notting Hill Gate Underground Station,940GZZLUNHG,429.2,5,1424,443,7.15,2027-01-02 00:54:37,134,57514.0
+hammersmith-city,Hammersmith & City,Paddington Underground Station,940GZZLUPAC,444.1,1,1011,670,7.4,2027-01-02 00:54:37,133,59064.0
+hammersmith-city,Hammersmith & City,Paddington (H&C Line)-Underground,940GZZLUPAH,177.0,2,911,857,2.95,2027-01-02 00:54:37,131,23187.0
+hammersmith-city,Hammersmith & City,Plaistow Underground Station,940GZZLUPLW,298.9,7,1618,676,4.98,2027-01-02 00:54:37,142,42448.0
+hammersmith-city,Hammersmith & City,Royal Oak Underground Station,940GZZLURYO,127.7,1,971,1089,2.13,2027-01-02 00:54:37,131,16724.0
+hammersmith-city,Hammersmith & City,Shepherd's Bush Market Underground Station,940GZZLUSBM,159.3,1,682,768,2.66,2027-01-02 00:54:37,133,21189.0
+hammersmith-city,Hammersmith & City,Stepney Green Underground Station,940GZZLUSGN,364.4,4,1768,641,6.07,2027-01-02 00:54:37,135,49200.0
+hammersmith-city,Hammersmith & City,St. James's Park Underground Station,940GZZLUSJP,1062.4,99,1738,81,17.71,2027-01-02 00:54:37,79,83930.0
+hammersmith-city,Hammersmith & City,South Kensington Underground Station,940GZZLUSKS,1042.3,92,1751,61,17.37,2027-01-02 00:54:37,60,62536.0
+hammersmith-city,Hammersmith & City,Sloane Square Underground Station,940GZZLUSSQ,1045.6,153,1805,58,17.43,2027-01-02 00:54:37,57,59601.0
+hammersmith-city,Hammersmith & City,Temple Underground Station,940GZZLUTMP,1006.6,112,1713,120,16.78,2027-01-02 00:54:37,109,109721.0
+hammersmith-city,Hammersmith & City,Tower Hill Underground Station,940GZZLUTWH,532.8,6,1768,242,8.88,2027-01-02 00:54:37,121,64469.0
+hammersmith-city,Hammersmith & City,Upton Park Underground Station,940GZZLUUPK,320.7,2,1497,671,5.34,2027-01-02 00:54:37,142,45535.0
+hammersmith-city,Hammersmith & City,Victoria Underground Station,940GZZLUVIC,1028.4,128,1686,70,17.14,2027-01-02 00:54:37,67,68906.0
+hammersmith-city,Hammersmith & City,West Ham Underground Station,940GZZLUWHM,355.5,6,1737,637,5.92,2027-01-02 00:54:37,141,50125.0
+hammersmith-city,Hammersmith & City,Wood Lane Underground Station,940GZZLUWLA,160.5,3,708,795,2.68,2027-01-02 00:54:37,133,21350.0
+hammersmith-city,Hammersmith & City,Whitechapel Underground Station,940GZZLUWPL,380.0,3,1759,527,6.33,2027-01-02 00:54:37,131,49782.0
+hammersmith-city,Hammersmith & City,Westminster Underground Station,940GZZLUWSM,1074.8,11,1816,95,17.91,2027-01-02 00:54:37,91,97803.0
+hammersmith-city,Hammersmith & City,Westbourne Park Underground Station,940GZZLUWSP,167.9,3,1091,848,2.8,2027-01-02 00:54:37,131,21992.0
+hammersmith-city,Hammersmith & City,Wembley Park Underground Station,940GZZLUWYP,1224.6,9,1807,158,20.41,2027-01-02 00:54:37,115,140833.0
+jubilee,Jubilee,Bermondsey Underground Station,940GZZLUBMY,94.9,1,676,3683,1.58,2027-01-02 00:54:37,307,29141.0
+jubilee,Jubilee,Bond Street Underground Station,940GZZLUBND,122.1,1,1609,4407,2.03,2027-01-02 00:54:37,307,37496.0
+jubilee,Jubilee,Baker Street Underground Station,940GZZLUBST,120.7,1,1489,4613,2.01,2027-01-02 00:54:37,307,37058.0
+jubilee,Jubilee,Canning Town Underground Station,940GZZLUCGT,102.8,1,1150,2953,1.71,2027-01-02 00:54:37,311,31982.0
+jubilee,Jubilee,Canons Park Underground Station,940GZZLUCPK,138.3,1,1209,2213,2.31,2027-01-02 00:54:37,305,42177.0
+jubilee,Jubilee,Canada Water Underground Station,940GZZLUCWR,119.5,1,730,3561,1.99,2027-01-02 00:54:37,307,36698.0
+jubilee,Jubilee,Canary Wharf Underground Station,940GZZLUCYF,103.4,1,850,3401,1.72,2027-01-02 00:54:37,307,31735.0
+jubilee,Jubilee,Dollis Hill Underground Station,940GZZLUDOH,97.7,1,779,3451,1.63,2027-01-02 00:54:37,310,30279.0
+jubilee,Jubilee,Finchley Road Underground Station,940GZZLUFYR,99.1,1,1069,4275,1.65,2027-01-02 00:54:37,309,30632.0
+jubilee,Jubilee,Green Park Underground Station,940GZZLUGPK,115.2,1,1789,4256,1.92,2027-01-02 00:54:37,308,35476.0
+jubilee,Jubilee,Kilburn Underground Station,940GZZLUKBN,112.0,1,829,3910,1.87,2027-01-02 00:54:37,309,34617.0
+jubilee,Jubilee,Kingsbury Underground Station,940GZZLUKBY,125.2,2,969,2477,2.09,2027-01-02 00:54:37,304,38076.0
+jubilee,Jubilee,London Bridge Underground Station,940GZZLULNB,80.9,1,478,3869,1.35,2027-01-02 00:54:37,302,24440.0
+jubilee,Jubilee,Neasden Underground Station,940GZZLUNDN,81.5,1,718,3350,1.36,2027-01-02 00:54:37,310,25259.0
+jubilee,Jubilee,North Greenwich Underground Station,940GZZLUNGW,98.3,1,1031,3242,1.64,2027-01-02 00:54:37,307,30190.0
+jubilee,Jubilee,Queensbury Underground Station,940GZZLUQBY,113.2,1,1089,2317,1.89,2027-01-02 00:54:37,304,34422.0
+jubilee,Jubilee,St. John's Wood Underground Station,940GZZLUSJW,115.4,1,1310,4505,1.92,2027-01-02 00:54:37,307,35442.0
+jubilee,Jubilee,Stratford Underground Station,940GZZLUSTD,143.5,1,1571,7470,2.39,2027-01-02 00:54:37,312,44766.0
+jubilee,Jubilee,Stanmore Underground Station,940GZZLUSTM,124.2,1,1329,6221,2.07,2027-01-02 00:54:37,305,37887.0
+jubilee,Jubilee,Swiss Cottage Underground Station,940GZZLUSWC,116.6,1,1190,4317,1.94,2027-01-02 00:54:37,307,35799.0
+jubilee,Jubilee,Southwark Underground Station,940GZZLUSWK,95.8,1,672,3867,1.6,2027-01-02 00:54:37,302,28924.0
+jubilee,Jubilee,West Ham Underground Station,940GZZLUWHM,138.4,1,1391,2705,2.31,2027-01-02 00:54:37,311,43053.0
+jubilee,Jubilee,West Hampstead Underground Station,940GZZLUWHP,97.5,1,950,4084,1.62,2027-01-02 00:54:37,309,30122.0
+jubilee,Jubilee,Willesden Green Underground Station,940GZZLUWIG,109.5,1,682,3807,1.82,2027-01-02 00:54:37,310,33933.0
+jubilee,Jubilee,Waterloo Underground Station,940GZZLUWLO,94.8,1,613,3968,1.58,2027-01-02 00:54:37,302,28633.0
+jubilee,Jubilee,Westminster Underground Station,940GZZLUWSM,102.4,1,911,4099,1.71,2027-01-02 00:54:37,301,30809.0
+jubilee,Jubilee,Wembley Park Underground Station,940GZZLUWYP,85.7,1,1116,3180,1.43,2027-01-02 00:54:37,308,26410.0
+metropolitan,Metropolitan,Aldgate Underground Station,940GZZLUALD,160.7,1,1588,2532,2.68,2027-01-02 00:54:37,269,43234.0
+metropolitan,Metropolitan,Amersham Underground Station,940GZZLUAMS,316.4,1,1746,1243,5.27,2027-01-02 00:54:37,281,88902.0
+metropolitan,Metropolitan,Barbican Underground Station,940GZZLUBBN,183.5,1,1718,2012,3.06,2027-01-02 00:54:37,267,48990.0
+metropolitan,Metropolitan,Baker Street Underground Station,940GZZLUBST,105.3,1,778,2835,1.76,2027-01-02 00:54:37,287,30222.0
+metropolitan,Metropolitan,Chalfont & Latimer Underground Station,940GZZLUCAL,337.8,1,1806,790,5.63,2027-01-02 00:54:37,286,96601.0
+metropolitan,Metropolitan,Chesham Underground Station,940GZZLUCSM,388.5,226,1660,631,6.48,2027-01-02 00:54:37,290,112675.0
+metropolitan,Metropolitan,Croxley Underground Station,940GZZLUCXY,266.4,1,1633,798,4.44,2027-01-02 00:54:37,320,85263.0
+metropolitan,Metropolitan,Chorleywood Underground Station,940GZZLUCYD,247.1,1,1531,756,4.12,2027-01-02 00:54:37,288,71168.0
+metropolitan,Metropolitan,Eastcote Underground Station,940GZZLUEAE,186.6,2,1102,1079,3.11,2027-01-02 00:54:37,301,56169.0
+metropolitan,Metropolitan,Euston Square Underground Station,940GZZLUESQ,180.4,2,1642,1867,3.01,2027-01-02 00:54:37,274,49430.0
+metropolitan,Metropolitan,Farringdon Underground Station,940GZZLUFCN,165.7,1,1838,1996,2.76,2027-01-02 00:54:37,267,44238.0
+metropolitan,Metropolitan,Finchley Road Underground Station,940GZZLUFYR,144.3,1,1748,3045,2.41,2027-01-02 00:54:37,291,42002.0
+metropolitan,Metropolitan,Great Portland Street Underground Station,940GZZLUGPS,175.2,1,1702,1785,2.92,2027-01-02 00:54:37,274,48008.0
+metropolitan,Metropolitan,Hillingdon Underground Station,940GZZLUHGD,239.7,1,1188,1042,3.99,2027-01-02 00:54:37,304,72868.0
+metropolitan,Metropolitan,Harrow-on-the-Hill Underground Station,940GZZLUHOH,186.2,1,1165,5182,3.1,2027-01-02 00:54:37,332,61803.0
+metropolitan,Metropolitan,Ickenham Underground Station,940GZZLUICK,216.1,1,1462,1051,3.6,2027-01-02 00:54:37,305,65910.0
+metropolitan,Metropolitan,King's Cross St. Pancras Underground Station,940GZZLUKSX,149.2,1,1342,1925,2.49,2027-01-02 00:54:37,273,40732.0
+metropolitan,Metropolitan,Liverpool Street Underground Station,940GZZLULVT,171.3,2,1687,2120,2.86,2027-01-02 00:54:37,266,45561.0
+metropolitan,Metropolitan,Moorgate Underground Station,940GZZLUMGT,153.4,1,1808,2158,2.56,2027-01-02 00:54:37,267,40970.0
+metropolitan,Metropolitan,Moor Park Underground Station,940GZZLUMPK,189.9,1,1028,1464,3.16,2027-01-02 00:54:37,326,61906.0
+metropolitan,Metropolitan,Neasden Underground Station,940GZZLUNDN,389.1,2,1739,1778,6.48,2027-01-02 00:54:37,296,115163.0
+metropolitan,Metropolitan,North Harrow Underground Station,940GZZLUNHA,276.0,1,1688,1404,4.6,2027-01-02 00:54:37,327,90252.0
+metropolitan,Metropolitan,Northwick Park Underground Station,940GZZLUNKP,160.8,1,1497,926,2.68,2027-01-02 00:54:37,293,47128.0
+metropolitan,Metropolitan,Northwood Underground Station,940GZZLUNOW,235.5,1,1268,1394,3.92,2027-01-02 00:54:37,326,76779.0
+metropolitan,Metropolitan,Northwood Hills Underground Station,940GZZLUNWH,252.9,1,1388,1397,4.22,2027-01-02 00:54:37,326,82434.0
+metropolitan,Metropolitan,Pinner Underground Station,940GZZLUPNR,266.8,1,1568,1412,4.45,2027-01-02 00:54:37,326,86991.0
+metropolitan,Metropolitan,Preston Road Underground Station,940GZZLUPRD,309.6,1,1708,2792,5.16,2027-01-02 00:54:37,344,106511.0
+metropolitan,Metropolitan,Rickmansworth Underground Station,940GZZLURKW,274.7,1,1340,780,4.58,2027-01-02 00:54:37,322,88455.0
+metropolitan,Metropolitan,Ruislip Manor Underground Station,940GZZLURSM,188.5,1,1162,1062,3.14,2027-01-02 00:54:37,301,56735.0
+metropolitan,Metropolitan,Ruislip Underground Station,940GZZLURSP,207.8,1,1282,1052,3.46,2027-01-02 00:54:37,301,62533.0
+metropolitan,Metropolitan,Rayners Lane Underground Station,940GZZLURYL,178.0,1,659,1119,2.97,2027-01-02 00:54:37,301,53568.0
+metropolitan,Metropolitan,Uxbridge Underground Station,940GZZLUUXB,193.4,1,1290,3251,3.22,2027-01-02 00:54:37,306,59173.0
+metropolitan,Metropolitan,Watford Underground Station,940GZZLUWAF,183.3,1,1598,1526,3.06,2027-01-02 00:54:37,348,63785.0
+metropolitan,Metropolitan,West Harrow Underground Station,940GZZLUWHW,185.7,1,1373,1149,3.1,2027-01-02 00:54:37,301,55883.0
+metropolitan,Metropolitan,Willesden Green Underground Station,940GZZLUWIG,469.0,3,1708,1512,7.82,2027-01-02 00:54:37,293,137415.0
+metropolitan,Metropolitan,Wembley Park Underground Station,940GZZLUWYP,286.2,1,1647,4321,4.77,2027-01-02 00:54:37,346,99030.0
+northern,Northern,Battersea Power Station Underground Station,940GZZBPSUST,145.1,1,1567,2408,2.42,2027-01-02 00:54:37,270,39180.0
+northern,Northern,Archway Underground Station,940GZZLUACY,96.5,1,639,3783,1.61,2027-01-02 00:54:37,300,28938.0
+northern,Northern,Angel Underground Station,940GZZLUAGL,93.2,1,1182,4413,1.55,2027-01-02 00:54:37,264,24608.0
+northern,Northern,Balham Underground Station,940GZZLUBLM,86.0,1,618,3430,1.43,2027-01-02 00:54:37,292,25112.0
+northern,Northern,Bank Underground Station,940GZZLUBNK,79.6,1,1023,4502,1.33,2027-01-02 00:54:37,264,21013.0
+northern,Northern,Borough Underground Station,940GZZLUBOR,74.4,1,843,4452,1.24,2027-01-02 00:54:37,269,20022.0
+northern,Northern,Burnt Oak Underground Station,940GZZLUBTK,132.9,1,975,2388,2.22,2027-01-02 00:54:37,307,40801.0
+northern,Northern,Brent Cross Underground Station,940GZZLUBTX,119.1,1,841,2964,1.98,2027-01-02 00:54:37,302,35971.0
+northern,Northern,Belsize Park Underground Station,940GZZLUBZP,112.8,1,1327,3639,1.88,2027-01-02 00:54:37,299,33723.0
+northern,Northern,Chalk Farm Underground Station,940GZZLUCFM,94.0,1,1147,3710,1.57,2027-01-02 00:54:37,297,27907.0
+northern,Northern,Charing Cross Underground Station,940GZZLUCHX,69.0,1,643,3602,1.15,2027-01-02 00:54:37,288,19858.0
+northern,Northern,Colindale Underground Station,940GZZLUCND,115.4,1,855,2525,1.92,2027-01-02 00:54:37,306,35304.0
+northern,Northern,Clapham Common Underground Station,940GZZLUCPC,78.2,1,724,3777,1.3,2027-01-02 00:54:37,289,22594.0
+northern,Northern,Clapham North Underground Station,940GZZLUCPN,90.1,1,724,3891,1.5,2027-01-02 00:54:37,286,25773.0
+northern,Northern,Clapham South Underground Station,940GZZLUCPS,87.8,1,604,3568,1.46,2027-01-02 00:54:37,292,25629.0
+northern,Northern,Colliers Wood Underground Station,940GZZLUCSD,94.0,1,666,2871,1.57,2027-01-02 00:54:37,295,27729.0
+northern,Northern,Camden Town Underground Station,940GZZLUCTN,47.8,1,643,7875,0.8,2027-01-02 00:54:37,298,14240.0
+northern,Northern,Elephant & Castle Underground Station,940GZZLUEAC,83.6,1,1699,4197,1.39,2027-01-02 00:54:37,269,22477.0
+northern,Northern,East Finchley Underground Station,940GZZLUEFY,72.1,1,823,3506,1.2,2027-01-02 00:54:37,304,21932.0
+northern,Northern,Edgware Underground Station,940GZZLUEGW,90.6,1,1154,4734,1.51,2027-01-02 00:54:37,308,27903.0
+northern,Northern,Embankment Underground Station,940GZZLUEMB,72.2,1,582,3531,1.2,2027-01-02 00:54:37,284,20515.0
+northern,Northern,Euston Underground Station,940GZZLUEUS,53.5,1,823,8086,0.89,2027-01-02 00:54:37,295,15795.0
+northern,Northern,Finchley Central Underground Station,940GZZLUFYC,62.4,1,944,3399,1.04,2027-01-02 00:54:37,305,19026.0
+northern,Northern,Goodge Street Underground Station,940GZZLUGDG,77.2,1,883,3912,1.29,2027-01-02 00:54:37,292,22538.0
+northern,Northern,Golders Green Underground Station,940GZZLUGGN,83.0,1,661,3398,1.38,2027-01-02 00:54:37,303,25144.0
+northern,Northern,High Barnet Underground Station,940GZZLUHBT,110.8,1,1323,6819,1.85,2027-01-02 00:54:37,309,34251.0
+northern,Northern,Hendon Central Underground Station,940GZZLUHCL,112.4,1,851,2774,1.87,2027-01-02 00:54:37,304,34179.0
+northern,Northern,Highgate Underground Station,940GZZLUHGT,79.1,1,819,3615,1.32,2027-01-02 00:54:37,301,23809.0
+northern,Northern,Hampstead Underground Station,940GZZLUHTD,100.4,1,1448,3448,1.67,2027-01-02 00:54:37,299,30033.0
+northern,Northern,Kennington Underground Station,940GZZLUKNG,47.9,1,844,7193,0.8,2027-01-02 00:54:37,289,13846.0
+northern,Northern,Kentish Town Underground Station,940GZZLUKSH,99.5,1,611,4051,1.66,2027-01-02 00:54:37,300,29864.0
+northern,Northern,King's Cross St. Pancras Underground Station,940GZZLUKSX,77.6,1,1002,4241,1.29,2027-01-02 00:54:37,264,20480.0
+northern,Northern,London Bridge Underground Station,940GZZLULNB,72.9,1,1332,4531,1.22,2027-01-02 00:54:37,264,19241.0
+northern,Northern,Leicester Square Underground Station,940GZZLULSQ,67.4,1,702,3666,1.12,2027-01-02 00:54:37,286,19285.0
+northern,Northern,Morden Underground Station,940GZZLUMDN,99.8,1,1025,7408,1.66,2027-01-02 00:54:37,298,29750.0
+northern,Northern,Moorgate Underground Station,940GZZLUMGT,66.3,1,1143,4496,1.1,2027-01-02 00:54:37,264,17501.0
+northern,Northern,Mill Hill East Underground Station,940GZZLUMHL,172.9,2,1433,605,2.88,2027-01-02 00:54:37,265,45831.0
+northern,Northern,Mornington Crescent Underground Station,940GZZLUMTC,74.8,1,672,3888,1.25,2027-01-02 00:54:37,296,22132.0
+northern,Northern,Old Street Underground Station,940GZZLUODS,81.9,1,1263,4479,1.36,2027-01-02 00:54:37,264,21631.0
+northern,Northern,Oval Underground Station,940GZZLUOVL,74.8,1,481,4221,1.25,2027-01-02 00:54:37,285,21321.0
+northern,Northern,Stockwell Underground Station,940GZZLUSKW,81.1,1,604,4004,1.35,2027-01-02 00:54:37,286,23200.0
+northern,Northern,South Wimbledon Underground Station,940GZZLUSWN,101.7,2,880,2558,1.7,2027-01-02 00:54:37,295,29988.0
+northern,Northern,Totteridge & Whetstone Underground Station,940GZZLUTAW,127.5,1,1714,2528,2.12,2027-01-02 00:54:37,307,39134.0
+northern,Northern,Tooting Bec Underground Station,940GZZLUTBC,82.3,1,722,3129,1.37,2027-01-02 00:54:37,292,24022.0
+northern,Northern,Tooting Broadway Underground Station,940GZZLUTBY,83.2,1,546,2977,1.39,2027-01-02 00:54:37,295,24534.0
+northern,Northern,Tottenham Court Road Underground Station,940GZZLUTCR,72.5,1,793,3816,1.21,2027-01-02 00:54:37,290,21037.0
+northern,Northern,Tufnell Park Underground Station,940GZZLUTFP,102.4,1,519,3966,1.71,2027-01-02 00:54:37,300,30729.0
+northern,Northern,West Finchley Underground Station,940GZZLUWFN,70.1,1,1473,2750,1.17,2027-01-02 00:54:37,305,21375.0
+northern,Northern,Waterloo Underground Station,940GZZLUWLO,77.7,1,664,3388,1.3,2027-01-02 00:54:37,284,22066.0
+northern,Northern,Woodside Park Underground Station,940GZZLUWOP,90.7,2,1533,2703,1.51,2027-01-02 00:54:37,305,27673.0
+northern,Northern,Warren Street Underground Station,940GZZLUWRR,75.9,1,913,3941,1.27,2027-01-02 00:54:37,293,22231.0
+northern,Northern,Nine Elms Underground Station,940GZZNEUGST,137.6,1,1447,1430,2.29,2027-01-02 00:54:37,270,37150.0
+piccadilly,Piccadilly,Acton Town Underground Station,940GZZLUACT,96.2,1,1391,6586,1.6,2027-01-02 00:54:37,280,26934.0
+piccadilly,Piccadilly,Alperton Underground Station,940GZZLUALP,210.1,2,1545,1012,3.5,2027-01-02 00:54:37,262,55056.0
+piccadilly,Piccadilly,Arnos Grove Underground Station,940GZZLUASG,126.0,1,1532,2726,2.1,2027-01-02 00:54:37,308,38819.0
+piccadilly,Piccadilly,Arsenal Underground Station,940GZZLUASL,181.7,1,1499,3623,3.03,2027-01-02 00:54:37,298,54143.0
+piccadilly,Piccadilly,Bounds Green Underground Station,940GZZLUBDS,181.3,2,1295,2807,3.02,2027-01-02 00:54:37,297,53857.0
+piccadilly,Piccadilly,Boston Manor Underground Station,940GZZLUBOS,148.7,1,907,2084,2.48,2027-01-02 00:54:37,277,41195.0
+piccadilly,Piccadilly,Barons Court Underground Station,940GZZLUBSC,137.7,1,1408,3880,2.3,2027-01-02 00:54:37,278,38288.0
+piccadilly,Piccadilly,Caledonian Road Underground Station,940GZZLUCAR,168.3,1,1741,3857,2.8,2027-01-02 00:54:37,298,50150.0
+piccadilly,Piccadilly,Covent Garden Underground Station,940GZZLUCGN,175.2,1,1817,3886,2.92,2027-01-02 00:54:37,289,50624.0
+piccadilly,Piccadilly,Cockfosters Underground Station,940GZZLUCKS,145.3,1,1498,5462,2.42,2027-01-02 00:54:37,332,48237.0
+piccadilly,Piccadilly,Eastcote Underground Station,940GZZLUEAE,504.9,4,1815,397,8.41,2027-01-02 00:54:37,211,106524.0
+piccadilly,Piccadilly,Ealing Common Underground Station,940GZZLUECM,255.3,1,1043,1224,4.26,2027-01-02 00:54:37,246,62807.0
+piccadilly,Piccadilly,Earl's Court Underground Station,940GZZLUECT,154.2,2,1721,3955,2.57,2027-01-02 00:54:37,282,43491.0
+piccadilly,Piccadilly,Finsbury Park Underground Station,940GZZLUFPK,153.7,1,1472,3535,2.56,2027-01-02 00:54:37,298,45788.0
+piccadilly,Piccadilly,Green Park Underground Station,940GZZLUGPK,165.1,1,1800,3771,2.75,2027-01-02 00:54:37,286,47229.0
+piccadilly,Piccadilly,Gloucester Road Underground Station,940GZZLUGTR,143.5,1,1648,3943,2.39,2027-01-02 00:54:37,283,40619.0
+piccadilly,Piccadilly,Holborn Underground Station,940GZZLUHBN,179.5,1,1843,3894,2.99,2027-01-02 00:54:37,290,52062.0
+piccadilly,Piccadilly,Hillingdon Underground Station,940GZZLUHGD,624.2,1,1805,332,10.4,2027-01-02 00:54:37,199,124220.0
+piccadilly,Piccadilly,Hatton Cross Underground Station,940GZZLUHNX,171.0,1,1137,1652,2.85,2027-01-02 00:54:37,284,48554.0
+piccadilly,Piccadilly,Hyde Park Corner Underground Station,940GZZLUHPC,151.5,1,1623,3827,2.52,2027-01-02 00:54:37,284,43035.0
+piccadilly,Piccadilly,Heathrow Terminal 4 Underground Station,940GZZLUHR4,317.1,1,1345,623,5.28,2027-01-02 00:54:37,248,78648.0
+piccadilly,Piccadilly,Heathrow Terminal 5 Underground Station,940GZZLUHR5,16.6,1,52,77,0.28,2027-01-02 00:54:37,77,1281.0
+piccadilly,Piccadilly,Heathrow Terminals 2 & 3 Underground Station,940GZZLUHRC,277.7,1,1268,1058,4.63,2027-01-02 00:54:37,282,78306.0
+piccadilly,Piccadilly,Hammersmith (Dist&Picc Line) Underground Station,940GZZLUHSD,128.0,1,1805,4007,2.13,2027-01-02 00:54:37,281,35973.0
+piccadilly,Piccadilly,Hounslow Central Underground Station,940GZZLUHWC,167.3,1,1183,1849,2.79,2027-01-02 00:54:37,281,47017.0
+piccadilly,Piccadilly,Hounslow East Underground Station,940GZZLUHWE,143.6,1,1093,1894,2.39,2027-01-02 00:54:37,280,40213.0
+piccadilly,Piccadilly,Hounslow West Underground Station,940GZZLUHWT,144.3,1,1230,1768,2.41,2027-01-02 00:54:37,282,40697.0
+piccadilly,Piccadilly,Holloway Road Underground Station,940GZZLUHWY,176.4,1,1559,3742,2.94,2027-01-02 00:54:37,297,52395.0
+piccadilly,Piccadilly,Ickenham Underground Station,940GZZLUICK,623.4,1,1798,338,10.39,2027-01-02 00:54:37,202,125927.0
+piccadilly,Piccadilly,Knightsbridge Underground Station,940GZZLUKNB,152.3,1,1732,3803,2.54,2027-01-02 00:54:37,284,43267.0
+piccadilly,Piccadilly,King's Cross St. Pancras Underground Station,940GZZLUKSX,162.6,1,1781,3942,2.71,2027-01-02 00:54:37,298,48442.0
+piccadilly,Piccadilly,Leicester Square Underground Station,940GZZLULSQ,162.0,1,1830,3876,2.7,2027-01-02 00:54:37,288,46652.0
+piccadilly,Piccadilly,Manor House Underground Station,940GZZLUMRH,166.3,1,1651,3418,2.77,2027-01-02 00:54:37,300,49901.0
+piccadilly,Piccadilly,North Ealing Underground Station,940GZZLUNEN,219.7,1,939,1216,3.66,2027-01-02 00:54:37,246,54053.0
+piccadilly,Piccadilly,Northfields Underground Station,940GZZLUNFD,124.8,1,728,4340,2.08,2027-01-02 00:54:37,279,34807.0
+piccadilly,Piccadilly,Oakwood Underground Station,940GZZLUOAK,186.7,1,1696,1862,3.11,2027-01-02 00:54:37,304,56744.0
+piccadilly,Piccadilly,Osterley Underground Station,940GZZLUOSY,128.0,1,973,1953,2.13,2027-01-02 00:54:37,279,35703.0
+piccadilly,Piccadilly,Piccadilly Circus Underground Station,940GZZLUPCC,160.0,1,1827,3836,2.67,2027-01-02 00:54:37,286,45774.0
+piccadilly,Piccadilly,Park Royal Underground Station,940GZZLUPKR,148.2,2,734,1184,2.47,2027-01-02 00:54:37,248,36744.0
+piccadilly,Piccadilly,Ruislip Manor Underground Station,940GZZLURSM,520.7,1,1686,382,8.68,2027-01-02 00:54:37,212,110382.0
+piccadilly,Piccadilly,Ruislip Underground Station,940GZZLURSP,580.2,1,1806,366,9.67,2027-01-02 00:54:37,213,123576.0
+piccadilly,Piccadilly,Russell Square Underground Station,940GZZLURSQ,173.5,1,1831,3897,2.89,2027-01-02 00:54:37,289,50146.0
+piccadilly,Piccadilly,Ravenscourt Park Underground Station,940GZZLURVP,877.3,399,1641,7,14.62,2027-01-02 00:54:37,6,5264.0
+piccadilly,Piccadilly,Rayners Lane Underground Station,940GZZLURYL,342.0,1,1727,868,5.7,2027-01-02 00:54:37,267,91321.0
+piccadilly,Piccadilly,South Ealing Underground Station,940GZZLUSEA,121.6,1,667,4448,2.03,2027-01-02 00:54:37,281,34180.0
+piccadilly,Piccadilly,Southgate Underground Station,940GZZLUSGT,176.6,1,1712,2007,2.94,2027-01-02 00:54:37,305,53861.0
+piccadilly,Piccadilly,South Harrow Underground Station,940GZZLUSHH,251.8,2,1206,939,4.2,2027-01-02 00:54:37,267,67234.0
+piccadilly,Piccadilly,South Kensington Underground Station,940GZZLUSKS,137.6,1,1744,3984,2.29,2027-01-02 00:54:37,283,38947.0
+piccadilly,Piccadilly,Sudbury Hill Underground Station,940GZZLUSUH,225.9,2,1085,960,3.76,2027-01-02 00:54:37,266,60097.0
+piccadilly,Piccadilly,Sudbury Town Underground Station,940GZZLUSUT,201.2,2,985,984,3.35,2027-01-02 00:54:37,265,53330.0
+piccadilly,Piccadilly,Turnham Green Underground Station,940GZZLUTNG,153.9,2,1692,3929,2.56,2027-01-02 00:54:37,268,41255.0
+piccadilly,Piccadilly,Turnpike Lane Underground Station,940GZZLUTPN,162.8,3,1018,3210,2.71,2027-01-02 00:54:37,300,48828.0
+piccadilly,Piccadilly,Uxbridge Underground Station,940GZZLUUXB,398.8,1,1701,978,6.65,2027-01-02 00:54:37,227,90519.0
+piccadilly,Piccadilly,Wood Green Underground Station,940GZZLUWOG,176.8,1,1152,2990,2.95,2027-01-02 00:54:37,300,53051.0
+victoria,Victoria,Blackhorse Road Underground Station,940GZZLUBLR,133.9,1,1348,3021,2.23,2027-01-02 00:54:37,305,40834.0
+victoria,Victoria,Brixton Underground Station,940GZZLUBXN,93.0,1,718,6492,1.55,2027-01-02 00:54:37,325,30209.0
+victoria,Victoria,Euston Underground Station,940GZZLUEUS,79.0,1,493,3135,1.32,2027-01-02 00:54:37,299,23629.0
+victoria,Victoria,Finsbury Park Underground Station,940GZZLUFPK,91.5,1,793,3117,1.52,2027-01-02 00:54:37,300,27453.0
+victoria,Victoria,Green Park Underground Station,940GZZLUGPK,78.9,1,396,3201,1.32,2027-01-02 00:54:37,300,23662.0
+victoria,Victoria,Highbury & Islington Underground Station,940GZZLUHAI,76.0,1,673,3084,1.27,2027-01-02 00:54:37,299,22713.0
+victoria,Victoria,King's Cross St. Pancras Underground Station,940GZZLUKSX,66.1,1,553,3144,1.1,2027-01-02 00:54:37,299,19751.0
+victoria,Victoria,Oxford Circus Underground Station,940GZZLUOXC,77.7,1,489,3250,1.3,2027-01-02 00:54:37,298,23143.0
+victoria,Victoria,Pimlico Underground Station,940GZZLUPCO,83.6,1,695,3217,1.39,2027-01-02 00:54:37,296,24742.0
+victoria,Victoria,Stockwell Underground Station,940GZZLUSKW,96.3,1,868,3285,1.6,2027-01-02 00:54:37,297,28590.0
+victoria,Victoria,Seven Sisters Underground Station,940GZZLUSVS,104.5,1,1033,3061,1.74,2027-01-02 00:54:37,305,31881.0
+victoria,Victoria,Tottenham Hale Underground Station,940GZZLUTMH,113.8,2,1228,3003,1.9,2027-01-02 00:54:37,305,34724.0
+victoria,Victoria,Victoria Underground Station,940GZZLUVIC,102.8,1,947,3224,1.71,2027-01-02 00:54:37,302,31044.0
+victoria,Victoria,Vauxhall Underground Station,940GZZLUVXL,84.2,1,636,3232,1.4,2027-01-02 00:54:37,296,24925.0
+victoria,Victoria,Warren Street Underground Station,940GZZLUWRR,75.5,1,374,3144,1.26,2027-01-02 00:54:37,299,22577.0
+victoria,Victoria,Walthamstow Central Underground Station,940GZZLUWWL,118.2,1,1454,6048,1.97,2027-01-02 00:54:37,311,36757.0
+waterloo-city,Waterloo & City,Bank Underground Station,940GZZLUBNK,38.9,1,194,263,0.65,2027-01-02 00:54:37,146,5682.0
+waterloo-city,Waterloo & City,Waterloo Underground Station,940GZZLUWLO,44.1,1,181,117,0.74,2027-01-02 00:54:37,85,3752.0
